@@ -1,0 +1,842 @@
+{
+ "7h-04": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "48",
+  "bai": "c3-b1",
+  "trich": "khi nghiên cứu lịch sử phát triển của xã hội loài người, nhất là lịch sử xã hội tư bản đã xây dựng nên học thuyết về hình thái kinh tế- xã hội",
+  "giai_thich": "Đề có chữ “tập trung”, tương ứng với chữ “nhất là” trong giáo trình. Hai ông xem cả lịch sử nhưng đào sâu nhất vào xã hội tư bản, nơi các ông đang sống.",
+  "sai": {
+   "A": "Có nghiên cứu nhưng không phải trọng tâm.",
+   "B": "Đây là phạm vi chung, còn đề hỏi chỗ tập trung.",
+   "C": "Có nghiên cứu nhưng không phải trọng tâm."
+  },
+  "meo": "“Tập trung” = “nhất là” = tư bản."
+ },
+ "7h-24": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "48",
+  "bai": "c3-b1",
+  "trich": "khi nghiên cứu lịch sử phát triển của xã hội loài người, nhất là lịch sử xã hội tư bản đã xây dựng nên học thuyết về hình thái kinh tế- xã hội",
+  "giai_thich": "Học thuyết rút ra từ lịch sử có thật của loài người, không phải từ mong muốn.",
+  "sai": {
+   "A": "Phong trào công nhân là điều kiện ra đời chủ nghĩa xã hội khoa học, không phải cơ sở của học thuyết này.",
+   "B": "Ước mơ là cách của các nhà không tưởng.",
+   "C": "Con người, giai cấp chỉ là một phần của bức tranh."
+  },
+  "meo": "Cơ sở là lịch sử loài người; trọng tâm là xã hội tư bản."
+ },
+ "7h-06": {
+  "chuong": 3,
+  "muc": "1",
+  "ten_muc": "Chủ nghĩa xã hội",
+  "trang": "48",
+  "bai": "c3-b1",
+  "trich": "Là trào lưu tư tưởng, lý luận phản ánh lý tưởng giải phóng nhân dân lao động khỏi áp bức, bóc lột, bất công",
+  "giai_thich": "Chủ nghĩa xã hội có bốn nghĩa: phong trào, tư tưởng, khoa học và chế độ xã hội. Tư tưởng xã hội chủ nghĩa chỉ là một trong bốn nghĩa đó, nên bị bao hàm.",
+  "sai": {
+   "B": "Không đồng nhất, vì chủ nghĩa xã hội còn ba nghĩa khác.",
+   "C": "Không khác biệt hoàn toàn, vì cái này nằm trong cái kia.",
+   "D": "Không hề đối lập."
+  },
+  "meo": "Bốn nghĩa chứa một nghĩa là bao hàm.",
+  "ghi_chu": "Giáo trình không nói thẳng quan hệ giữa hai thuật ngữ; đáp án suy ra từ bốn nghĩa của chủ nghĩa xã hội."
+ },
+ "7h-22": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b1",
+  "trich": "Sự thay thế này được thực hiện thông qua cách mạng xã hội chủ nghĩa xuất phát từ hai tiền đề vật chất quan trọng nhất là sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân",
+  "giai_thich": "Giai cấp cũ không tự rời bỏ quyền lực, nên muốn đổi hình thái phải có cách mạng xã hội.",
+  "sai": {
+   "A": "Phát triển dần dần tạo điều kiện, còn bước thay thế là bước nhảy bằng cách mạng.",
+   "C": "Chỉ có nhu cầu thì chưa đủ, phải có tiền đề vật chất.",
+   "D": "Giai cấp trung tâm là chủ thể, không phải cách thức thay thế."
+  },
+  "meo": "Đổi hình thái thì phải cách mạng."
+ },
+ "nh-108": {
+  "chuong": 3,
+  "muc": "1.2",
+  "ten_muc": "Điều kiện ra đời chủ nghĩa xã hội",
+  "trang": "50",
+  "bai": "c3-b1",
+  "trich": "Khi đó bắt đầu thời đại môt cuộc cách mạng",
+  "giai_thich": "Thay hẳn một hình thái này bằng một hình thái khác, vừa căn bản vừa triệt để, thì gọi là cách mạng xã hội.",
+  "sai": {
+   "A": "Đột biến là từ của sinh học.",
+   "C": "Cải cách chỉ sửa một phần, giữ nguyên chế độ.",
+   "D": "Tiến bộ xã hội là xu hướng chung, không phải bước thay thế."
+  },
+  "meo": "Căn bản, toàn diện, triệt để là cách mạng; sửa từng phần là cải cách.",
+  "ghi_chu": "Giáo trình không nêu định nghĩa này; đáp án theo bảng đáp án của ngân hàng câu hỏi.",
+  "truc_tiep": false
+ },
+ "nh-075": {
+  "chuong": 3,
+  "muc": "1.2",
+  "ten_muc": "Điều kiện ra đời chủ nghĩa xã hội",
+  "trang": "50",
+  "bai": "c3-b1",
+  "trich": "Mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa đối với tư liệu sản xuất trở thành mâu thuẫn kinh tế cơ bản của chủ nghĩa tư bản",
+  "giai_thich": "“Sâu xa” là tìm cái gốc kinh tế. Gốc đó là lực lượng sản xuất lớn lên mà quan hệ sản xuất cũ kìm lại.",
+  "sai": {
+   "B": "Chỉ mới một vế, chưa thành mâu thuẫn.",
+   "C": "Là điều kiện về lực lượng thực hiện, không phải nguyên nhân sâu xa.",
+   "D": "Là biểu hiện của mâu thuẫn đó."
+  },
+  "meo": "Sâu xa = lực lượng sản xuất đụng quan hệ sản xuất."
+ },
+ "9h-32": {
+  "chuong": 3,
+  "muc": "1.2",
+  "ten_muc": "Điều kiện ra đời chủ nghĩa xã hội",
+  "trang": "50",
+  "bai": "c3-b1",
+  "trich": "Chính sự phát triển về lực lượng sản xuất và sự trưởng thành của giai cấp công nhân là tiền đề kinh tế- xã hội dẫn tới sự sụp đổ không tránh khỏi của chủ nghĩa tư bản",
+  "giai_thich": "Tiền đề kinh tế là lực lượng sản xuất, tiền đề xã hội là giai cấp công nhân. Phải đủ cả hai vế.",
+  "sai": {
+   "B": "Mâu thuẫn là lý do phải thay đổi, nhưng giáo trình gọi tên tiền đề bằng hai vế ở trên.",
+   "C": "Thiếu vế xã hội là giai cấp công nhân.",
+   "D": "Không phải cách giáo trình lý giải."
+  },
+  "meo": "Kinh tế: lực lượng sản xuất. Xã hội: giai cấp công nhân."
+ },
+ "tk-306": {
+  "chuong": 3,
+  "muc": "1.2",
+  "ten_muc": "Điều kiện ra đời chủ nghĩa xã hội",
+  "trang": "50",
+  "bai": "c3-b1",
+  "trich": "Chính sự phát triển về lực lượng sản xuất và sự trưởng thành của giai cấp công nhân là tiền đề kinh tế- xã hội dẫn tới sự sụp đổ không tránh khỏi của chủ nghĩa tư bản",
+  "giai_thich": "Bốn phương án chỉ khác nhau ở tên giai cấp. Giai cấp đối lập trực tiếp với tư sản là giai cấp công nhân.",
+  "sai": {
+   "B": "Nông dân không phải lực lượng do đại công nghiệp sinh ra.",
+   "C": "Trí thức không phải giai cấp đối lập với tư sản.",
+   "D": "Thừa nông dân so với giáo trình."
+  },
+  "meo": "Người đào huyệt chôn tư sản là công nhân."
+ },
+ "tk-308": {
+  "chuong": 3,
+  "muc": "1.2",
+  "ten_muc": "Điều kiện ra đời chủ nghĩa xã hội",
+  "trang": "50",
+  "bai": "c3-b1",
+  "trich": "biểu hiện về mặt xã hội là mâu thuẫn giữa giai cấp công nhân hiện đại với giai cấp tư sản lỗi thời",
+  "giai_thich": "Lực lượng sản xuất gắn với công nhân, chế độ chiếm hữu gắn với tư sản. Vì vậy mâu thuẫn kinh tế hiện ra thành mâu thuẫn giữa hai giai cấp này.",
+  "sai": {
+   "A": "Nông dân không phải giai cấp cơ bản của xã hội tư bản.",
+   "C": "Trí thức không phải một bên của mâu thuẫn cơ bản.",
+   "D": "Đây là mâu thuẫn thời cách mạng tư sản."
+  },
+  "meo": "Hiện đại đụng lỗi thời."
+ },
+ "ot-301": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b1",
+  "trich": "Sự thay thế này được thực hiện thông qua cách mạng xã hội chủ nghĩa",
+  "giai_thich": "Từ tư bản lên cộng sản thì loại cách mạng tương ứng là cách mạng xã hội chủ nghĩa.",
+  "sai": {
+   "B": "Đúng nhưng quá chung, dùng cho mọi lần đổi hình thái.",
+   "C": "Cách mạng dân tộc nhằm giành độc lập.",
+   "D": "Cách mạng dân tộc dân chủ nhân dân là bước trước ở các nước thuộc địa."
+  },
+  "meo": "Đề nêu rõ tư bản lên cộng sản thì chọn tên cụ thể: xã hội chủ nghĩa."
+ },
+ "ot-302": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b1",
+  "trich": "hình thái kinh tế - xã hội cộng sản chủ nghĩa phát triển từ thấp lên cao qua hai giai đoạn, giai đoạn thấp và giai đoạn cao",
+  "giai_thich": "Mác và Ăngghen gọi tên hai giai đoạn là thấp và cao. Cách gọi giai đoạn thấp là chủ nghĩa xã hội phổ biến về sau.",
+  "sai": {
+   "A": "Đúng về nội dung nhưng không phải cách gọi của hai ông trong giáo trình.",
+   "B": "Thời kỳ quá độ nằm giữa hai xã hội, không được tính là một giai đoạn ở câu này.",
+   "C": "“Giai đoạn đầu” và “chủ nghĩa xã hội” là một, nên thiếu giai đoạn cao."
+  },
+  "meo": "Theo Mác - Ăngghen: thấp và cao."
+ },
+ "ot-303": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b1",
+  "trich": "đối với những nước chưa có chủ nghĩa tư bản phát triển cao “cần phải có thời kỳ quá độ khá lâu dài từ chủ nghĩa tư bản lên chủ nghĩa xã hội”",
+  "giai_thich": "Nước chưa qua chủ nghĩa tư bản phát triển thì thiếu công nghiệp, nên phải đi lâu hơn.",
+  "sai": {
+   "A": "Nước tư bản phát triển đã có sẵn cơ sở vật chất nên quá độ nhanh hơn.",
+   "C": "Chiến tranh gây khó khăn nhưng không phải tiêu chí Lênin nêu.",
+   "D": "Thuộc địa cũng không phải tiêu chí ở câu này."
+  },
+  "meo": "Xuất phát thấp thì đi lâu."
+ },
+ "ot-304": {
+  "chuong": 3,
+  "muc": "1.2",
+  "ten_muc": "Điều kiện ra đời chủ nghĩa xã hội",
+  "trang": "51",
+  "bai": "c3-b1",
+  "trich": "trên thực tế được thực hiện bằng con đường bạo lực cách mạng nhằm lật đổ chế độ tư bản chủ nghĩa",
+  "giai_thich": "Đề có chữ “trên thực tế”. Trong lịch sử, giai cấp tư sản không tự trao quyền, nên cách mạng phải dùng bạo lực.",
+  "sai": {
+   "A": "Chưa từng thành công trên thực tế theo giáo trình.",
+   "B": "Giáo trình không nêu con đường nghị trường.",
+   "D": "Giáo dục, thuyết phục không lật đổ được chế độ cũ."
+  },
+  "meo": "Thực tế: bạo lực. Lý thuyết: hòa bình."
+ },
+ "ot-305": {
+  "chuong": 3,
+  "muc": "1.2",
+  "ten_muc": "Điều kiện ra đời chủ nghĩa xã hội",
+  "trang": "51",
+  "bai": "c3-b1",
+  "trich": "về mặt lý thuyết cũng có thể được tiến hành bằng con đường hòa bình, nhưng vô cùng hiếm, quí và trên thực tế chưa xảy ra",
+  "giai_thich": "Đề có chữ “về mặt lý thuyết”, nên câu trả lời là hòa bình.",
+  "sai": {
+   "B": "Bạo lực là con đường trên thực tế.",
+   "C": "Không phải tên một con đường trong giáo trình.",
+   "D": "Không phải tên một con đường trong giáo trình."
+  },
+  "meo": "Lý thuyết: hòa bình. Thực tế: bạo lực."
+ },
+ "nh-042": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b1",
+  "trich": "Trong tác phẩm “Phê phán cương lĩnh Gôta” (1875) C.Mác đã cho rằng",
+  "giai_thich": "Giáo trình ghi rõ tên tác giả là C.Mác, viết năm 1875.",
+  "sai": {
+   "B": "Ăngghen không phải tác giả.",
+   "C": "Tác phẩm này Mác viết riêng.",
+   "D": "Lênin sinh năm 1870, khi đó mới năm tuổi."
+  },
+  "meo": "Gôta, 1875, Mác."
+ },
+ "nh-099": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "C. Mác khẳng định: “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kia",
+  "giai_thich": "Câu này ở trong “Phê phán cương lĩnh Gôta”, tác phẩm Mác viết riêng năm 1875.",
+  "sai": {
+   "B": "Ăngghen không phải tác giả câu này.",
+   "C": "Tác phẩm chứa câu này không phải viết chung.",
+   "D": "Lênin có câu khác: “Về lý luận, không thể nghi ngờ gì được…”."
+  },
+  "meo": "“Cải biến cách mạng” là Mác, “không thể nghi ngờ” là Lênin."
+ },
+ "nh-103": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b1",
+  "trich": "giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là thời kỳ quá độ lên chủ nghĩa cộng sản",
+  "giai_thich": "Tính cả bước chuyển, hình thái cộng sản chủ nghĩa bắt đầu từ thời kỳ quá độ và hoàn thành khi xây xong giai đoạn cao.",
+  "sai": {
+   "A": "Đảng ra đời khi vẫn còn chủ nghĩa tư bản; và mới tới chủ nghĩa xã hội thì chưa kết thúc.",
+   "C": "Bỏ mất giai đoạn thấp.",
+   "D": "Đã có phương án phù hợp."
+  },
+  "meo": "Quá độ, giai đoạn thấp, giai đoạn cao.",
+  "ghi_chu": "Giáo trình đặt thời kỳ quá độ ở giữa hai xã hội, không nói thẳng hình thái bắt đầu từ đâu; đáp án theo bảng đáp án của ngân hàng câu hỏi."
+ },
+ "7h-08": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "53",
+  "bai": "c3-b2",
+  "trich": "chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
+  "giai_thich": "Đề hỏi ý không phải đặc trưng. Phương án được chọn đổi “công hữu” thành “tư hữu”, chỉ một chữ nhưng ngược hẳn nghĩa.",
+  "sai": {
+   "A": "Đúng, là đặc trưng thứ nhất.",
+   "C": "Đúng, là đặc trưng thứ tư.",
+   "D": "Đúng, là đặc trưng thứ hai."
+  },
+  "meo": "Soi chữ công hữu và tư hữu trước tiên."
+ },
+ "7h-11": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "52",
+  "bai": "c3-b2",
+  "trich": "Đây là sự khác biệt về chất giữa hình thái kinh tế - xã hội cộng sản chủ nghĩa so với các hình thái kinh tế - xã hội ra đời trước, thể hiện ở bản chất nhân văn, nhân đạo, vì sự nghiệp giải phóng giai cấp, giải phóng xã hội, giải phóng con người",
+  "giai_thich": "Khác về chất nằm ở chỗ xã hội này sinh ra để làm gì: giải phóng con người. Ngay sau đó giáo trình gọi điều này là “mục tiêu tổng quát” (tr. 52).",
+  "sai": {
+   "B": "Lực lượng liên minh là cách tiến hành cách mạng.",
+   "C": "Thời cơ thay đổi theo hoàn cảnh.",
+   "D": "Lý luận soi đường là công cụ."
+  },
+  "meo": "Khác về chất = khác về mục tiêu."
+ },
+ "7h-15": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "54",
+  "bai": "c3-b2",
+  "trich": "những nước chưa trải qua chủ nghĩa tư bản di lên chủ nghĩa xã hội cần thiết phải học hỏi kinh nghiệm tử các nước phát triển",
+  "giai_thich": "Lênin khuyên dùng cả hai tay mà lấy cái tốt của nước ngoài: đường sắt Phổ, tơ-rớt và giáo dục Mỹ. Đó là học hỏi kinh nghiệm.",
+  "sai": {
+   "A": "Cần thiết nhưng không phải cách nói của giáo trình ở đây.",
+   "C": "Giáo trình không nêu vốn đầu tư nước ngoài.",
+   "D": "Sức mạnh dân tộc quan trọng nhưng không phải ý này."
+  },
+  "meo": "Hai tay lấy cái tốt của nước ngoài."
+ },
+ "9h-39": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "53",
+  "bai": "c3-b2",
+  "trich": "Đây là đặc trưng về phương diện kinh tế của chủ nghĩa xã hội",
+  "giai_thich": "Nền kinh tế, lực lượng sản xuất, công hữu đều là từ kinh tế. Giáo trình cũng gọi thẳng như vậy.",
+  "sai": {
+   "A": "Phương diện xã hội nói về con người, giai cấp.",
+   "B": "Phương diện văn hóa là đặc trưng thứ năm.",
+   "D": "Phương diện chính trị là nhà nước kiểu mới."
+  },
+  "meo": "Có “tư liệu sản xuất” thì là kinh tế."
+ },
+ "ot-306": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "55",
+  "bai": "c3-b2",
+  "trich": "Thứ sáu, chủ nghĩa xã hội bảo đảm bình đẳng, đoàn kết giữa các dân tộc và có quan hệ hữu nghị, hợp tác với nhân dân các nước trên thế giới",
+  "giai_thich": "Mục 1.3 liệt kê từ một tới sáu, đặc trưng cuối là “Thứ sáu”. Đừng nhầm với tám đặc trưng của chủ nghĩa xã hội Việt Nam.",
+  "sai": {
+   "A": "Thiếu một đặc trưng.",
+   "C": "Thừa một đặc trưng.",
+   "D": "Tám là mô hình Việt Nam theo Cương lĩnh 2011."
+  },
+  "meo": "Lý luận chung 6, Việt Nam 8."
+ },
+ "ot-307": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "52",
+  "bai": "c3-b2",
+  "trich": "mục đích cao nhất, cuối cùng của những cải tạo xã hội chủ nghĩa là thực hiện nguyên tắc: làm theo năng lực, hưởng theo nhu cầu",
+  "giai_thich": "Chữ “cao nhất, cuối cùng” chỉ xã hội cộng sản, nơi của cải dồi dào nên ai cần bao nhiêu hưởng bấy nhiêu.",
+  "sai": {
+   "A": "Không phải nguyên tắc giáo trình nêu.",
+   "B": "Không phải nguyên tắc giáo trình nêu.",
+   "D": "Hưởng theo lao động là nguyên tắc của giai đoạn đầu."
+  },
+  "meo": "Giai đoạn đầu theo lao động, cuối cùng theo nhu cầu."
+ },
+ "ot-308": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "53",
+  "bai": "c3-b2",
+  "trich": "từ chủ nghĩa tư bản, nhân loại chỉ có thể tiến thẳng lên chủ nghĩa xã hội, nghĩa là chế độ công hữu về các tư liệu sản xuất và chế độ phân phối theo lao động của mỗi người",
+  "giai_thich": "Công hữu thì công hữu tư liệu sản xuất; ở chủ nghĩa xã hội thì phân phối theo lao động.",
+  "sai": {
+   "A": "Không nói công hữu lực lượng sản xuất, và không phân phối theo đóng góp vốn.",
+   "B": "Theo nhu cầu là giai đoạn cao.",
+   "C": "Không phải chữ của Lênin."
+  },
+  "meo": "Tư liệu sản xuất và lao động."
+ },
+ "tk-304": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "52",
+  "bai": "c3-b2",
+  "trich": "Đây là đặc trưng thể hiện thuộc tính bản chất của chủ nghĩa xã hội, xã hội vì con người và do con người",
+  "giai_thich": "Câu trên của giáo trình nằm ngay dưới đặc trưng thứ hai: xã hội do nhân dân lao động làm chủ. Cụm “thuộc tính bản chất” chỉ xuất hiện ở đó.",
+  "sai": {
+   "A": "Là đặc trưng thứ nhất, giáo trình gọi là sự khác biệt về chất.",
+   "C": "Là đặc trưng về phương diện kinh tế.",
+   "D": "Là đặc trưng về văn hóa."
+  },
+  "meo": "Thuộc tính bản chất = nhân dân làm chủ.",
+  "ghi_chu": "File tham khảo gốc khoanh phương án giải phóng con người. Đáp án ở đây theo đúng cụm từ trong giáo trình."
+ },
+ "tk-305": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "53",
+  "bai": "c3-b2",
+  "trich": "Mục tiêu cao nhất của chủ nghĩa xã hội là giải phóng con người trên cơ sở điều kiện kinh tế - xã hội phát triển, mà xét đến cùng là trình độ phát triển cao của lực lượng sản xuất",
+  "giai_thich": "Đề chép đúng nửa đầu câu này nên chọn phương án chép đúng nửa sau.",
+  "sai": {
+   "B": "Đây là câu liền sau, nói về nền kinh tế của chủ nghĩa xã hội.",
+   "C": "Cũng thuộc câu liền sau.",
+   "D": "Đã có phương án đúng nguyên văn."
+  },
+  "meo": "Có chữ “xét đến cùng” thì là lực lượng sản xuất.",
+  "ghi_chu": "File tham khảo gốc khoanh phương án nói về công hữu tư liệu sản xuất. Đáp án ở đây theo nguyên văn giáo trình."
+ },
+ "tk-310": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "53",
+  "bai": "c3-b2",
+  "trich": "để nâng cao năng suất lao động cần phải tổ chức lao động theo một trình độ cao hơn, tổ chức chặt chẽ và kỷ luật lao động nghiêm",
+  "giai_thich": "Đề chép câu này gần như nguyên văn. Phương án đúng có đủ ba ý: trình độ cao hơn, tổ chức chặt chẽ, kỷ luật nghiêm.",
+  "sai": {
+   "B": "Thêm trang thiết bị hiện đại, không có trong câu.",
+   "C": "Tay nghề và thiết bị không phải ý của câu.",
+   "D": "Cải tiến máy móc cũng không phải ý của câu."
+  },
+  "meo": "Tổ chức cao hơn, chặt hơn, nghiêm hơn.",
+  "ghi_chu": "File tham khảo gốc khoanh phương án có “trang thiết bị hiện đại”. Đáp án ở đây theo nguyên văn giáo trình."
+ },
+ "nh-085": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "53",
+  "bai": "c3-b2",
+  "trich": "bước thứ nhất trong cách mạng công nhân là giai cấp vô sản biến thành giai cấp thống trị là giành lấy dân chủ",
+  "giai_thich": "Việc đầu tiên là nắm được chính quyền. Có chính quyền rồi mới xây dựng được xã hội mới và giải phóng con người.",
+  "sai": {
+   "A": "Đây là mục tiêu cuối cùng.",
+   "C": "Xóa bỏ bóc lột là việc làm sau khi có chính quyền.",
+   "D": "Các mục tiêu ở những bước khác nhau, không gộp được."
+  },
+  "meo": "Bước một giành chính quyền, bước cuối giải phóng con người."
+ },
+ "nh-172": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "56",
+  "bai": "c3-b2",
+  "trich": "Đó cũng là cơ sở để Người đưa ra khẩu hiệu: “Vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại”",
+  "giai_thich": "Chữ “Người” ở đây chỉ V.I.Lênin. Khẩu hiệu này thêm “các dân tộc bị áp bức” so với khẩu hiệu trong Tuyên ngôn.",
+  "sai": {
+   "A": "Mác chỉ kêu gọi vô sản các nước, cùng với Ăngghen.",
+   "B": "Khẩu hiệu của hai ông không có vế “các dân tộc bị áp bức”.",
+   "D": "Hồ Chí Minh tiếp thu khẩu hiệu này."
+  },
+  "meo": "Có “các dân tộc bị áp bức” là Lênin."
+ },
+ "203-06": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b3",
+  "trich": "Thích ứng với thời kỳ ấy là một thời kỳ quá độ chính trị, và nhà nước của thời kỳ ấy không thể là cái gì khác hơn là nền chuyên chính cách mạng của giai cấp vô sản",
+  "giai_thich": "Ngay sau câu trong đề, Mác nói tiếp thời kỳ ấy ứng với “một thời kỳ quá độ chính trị”. Giáo trình cũng mở đầu đoạn này bằng cụm đó.",
+  "sai": {
+   "A": "Đúng về ý chung, nhưng không phải tên Mác dùng trong câu này.",
+   "B": "Diễn đạt sai, không ai gọi như vậy.",
+   "C": "Chỉ lặp lại vế đầu của câu, không phải tên gọi."
+  },
+  "meo": "Đọc tiếp câu của Mác: quá độ chính trị.",
+  "ghi_chu": "Phương án “thời kỳ quá độ lên chủ nghĩa xã hội” cũng hợp nghĩa. Đáp án ở đây theo sát câu chữ của Mác trong giáo trình."
+ },
+ "7h-03": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b3",
+  "trich": "cần thiết phải có thời kỳ quá độ khá lâu dài từ chủ nghĩa tư bản lên chủ nghĩa xã hội- những cơn đau đẻ kéo dài",
+  "giai_thich": "Xã hội mới sinh ra từ xã hội cũ như một ca sinh khó, phải đau lâu. Hình ảnh này chỉ thời kỳ quá độ.",
+  "sai": {
+   "A": "Chủ nghĩa xã hội là lúc đã sinh ra.",
+   "B": "Thời trung cổ không liên quan.",
+   "D": "Chủ nghĩa cộng sản là giai đoạn cao, về sau."
+  },
+  "meo": "Đau đẻ là đang chuyển, tức là quá độ."
+ },
+ "7h-29": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "V.I.Lênin trong điều kiện nước Nga xô- viết cũng khẳng định: “Về lý luận, không thể nghi ngờ gì được rằng giữa chủ nghĩa tư bản và chủ nghĩa cộng sản, có một thời kỳ quá độ nhất định”",
+  "giai_thich": "“Không thể nghi ngờ gì” là cách nói một điều chắc chắn phải có. Câu này nằm trong mục về tính tất yếu khách quan của thời kỳ quá độ.",
+  "sai": {
+   "B": "Quá chung, không nói đúng ý thời kỳ quá độ.",
+   "C": "Quá chung.",
+   "D": "Câu nói về thời kỳ ở giữa, không phải về sự thay thế nói chung."
+  },
+  "meo": "Không thể nghi ngờ = tất yếu."
+ },
+ "tk-307": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "V.I.Lênin trong điều kiện nước Nga xô- viết cũng khẳng định: “Về lý luận, không thể nghi ngờ gì được rằng",
+  "giai_thich": "Câu này là của Lênin, nói lại và khẳng định quan điểm của Mác.",
+  "sai": {
+   "A": "Mác có câu về “thời kỳ cải biến cách mạng”.",
+   "B": "Ăngghen không phải tác giả.",
+   "D": "Không phải câu viết chung."
+  },
+  "meo": "“Không thể nghi ngờ gì” là Lênin."
+ },
+ "7h-40": {
+  "chuong": 3,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa xã hội, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+  "trang": "49",
+  "bai": "c3-b3",
+  "trich": "đối với các nước chưa trải qua chủ nghĩa tư bản phát triển, cần thiết phải có thời kỳ quá độ khá lâu dài từ chủ nghĩa tư bản lên chủ nghĩa xã hội",
+  "giai_thich": "Nước xuất phát thấp thì đi lâu, nước đã phát triển thì đi nhanh. Vậy dài hay ngắn tùy đặc điểm từng nước.",
+  "sai": {
+   "A": "Nguyện vọng không thay được điều kiện khách quan.",
+   "B": "Quyết tâm của lãnh đạo cũng vậy.",
+   "D": "Xu thế thời đại chung cho mọi nước, không giải thích được vì sao nước nhanh nước chậm."
+  },
+  "meo": "Dài ngắn tùy điểm xuất phát.",
+  "ghi_chu": "Giáo trình không nêu thẳng câu trả lời; đáp án suy ra từ cách phân biệt hai loại nước."
+ },
+ "203-01": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "Quá độ gián tiếp từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đối với những nước chưa trải qua chủ nghĩa tư bản phát triển",
+  "giai_thich": "Nước đi từ tư bản phát triển khác hẳn nước đi từ thuộc địa, nửa phong kiến. Đặc thù và điểm xuất phát của mỗi nước quyết định nội dung và độ dài của thời kỳ quá độ.",
+  "sai": {
+   "B": "Nhanh hay chậm là kết quả, không phải nguyên nhân.",
+   "C": "Là quy luật kinh tế chung, không chỉ ra nét riêng từng nước.",
+   "D": "Là quá trình thực hiện, không phải yếu tố quy định ban đầu."
+  },
+  "meo": "Xuất phát điểm quyết định đường đi.",
+  "ghi_chu": "Giáo trình không nêu thẳng câu này; đáp án suy ra từ cách phân biệt hai loại quá độ."
+ },
+ "203-08": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "theo đúng lý luận Mác - Lênin, đều đang trải qua thời kỳ quá độ gián tiếp với những trình độ phát triển khác nhau",
+  "giai_thich": "Các nước đi lên chủ nghĩa xã hội tới nay đều chưa qua chủ nghĩa tư bản phát triển, nên đều là quá độ gián tiếp.",
+  "sai": {
+   "A": "Đúng cho mọi thời kỳ quá độ, không trả lời được loại nào.",
+   "C": "Không phải tên gọi trong giáo trình.",
+   "D": "Quá độ trực tiếp “chưa từng diễn ra” (tr. 57)."
+  },
+  "meo": "Trực tiếp thì chưa có, thực tế toàn là gián tiếp."
+ },
+ "203-24": {
+  "chuong": 3,
+  "muc": "2.2",
+  "ten_muc": "Đặc điểm thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "58",
+  "bai": "c3-b3",
+  "trich": "Xã hội của thời kỳ quá độ là xã hội có sự đan xen của nhiều tàn dư về mọi phương diện kinh tế, đạo đức, tinh thần của chủ nghĩa tư bản và những yếu tố mới mang tính chất xã hội chủ nghĩa",
+  "giai_thich": "Nổi bật nhất là cái cũ và cái mới cùng tồn tại ở mọi lĩnh vực. Ba phương án còn lại chỉ là biểu hiện ở từng lĩnh vực.",
+  "sai": {
+   "A": "Chỉ là đặc điểm về kinh tế.",
+   "B": "Chỉ là đặc điểm về tư tưởng - văn hóa.",
+   "D": "Chỉ là đặc điểm về xã hội."
+  },
+  "meo": "Hỏi cái bao trùm thì chọn “trên tất cả các lĩnh vực”."
+ },
+ "203-37": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "với sự giúp đỡ của giai cấp vô sản đã chiến thắng, các dân tộc lạc hậu có thể rút ngắn khá nhiều quá trình phát triển của mình lên xã hội xã hội chủ nghĩa",
+  "giai_thich": "Nước đi sau được nước đi trước giúp thì không phải làm lại từ đầu. Các nhà kinh điển nêu đúng một điều kiện: sự giúp đỡ của giai cấp vô sản đã chiến thắng.",
+  "sai": {
+   "B": "Lợi thế riêng không phải điều kiện được nêu.",
+   "C": "Chủ động là cần nhưng không phải điều kiện trong câu này.",
+   "D": "Học hỏi kinh nghiệm là lời khuyên khác của Lênin."
+  },
+  "meo": "Rút ngắn nhờ được giúp đỡ."
+ },
+ "nh-177": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "58",
+  "bai": "c3-b3",
+  "trich": "tiến tới chủ nghĩa cộng sản không phải trải qua giai đoạn phát triển tư bản chủ nghĩa",
+  "giai_thich": "Câu của Lênin được giáo trình trích nguyên văn, chữ cần điền là “giai đoạn”.",
+  "sai": {
+   "A": "“Chế độ” là chữ trong câu của Đại hội IX: “bỏ qua chế độ tư bản chủ nghĩa”.",
+   "C": "Sai chữ so với nguyên văn.",
+   "D": "Sai chữ so với nguyên văn."
+  },
+  "meo": "Lênin: giai đoạn. Đại hội IX: chế độ."
+ },
+ "nh-100": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "phân biệt có hai loại quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản",
+  "giai_thich": "Hai loại là trực tiếp (từ nước tư bản phát triển) và gián tiếp (từ nước chưa qua tư bản phát triển).",
+  "sai": {
+   "B": "Giáo trình chỉ nêu hai loại.",
+   "C": "Giáo trình chỉ nêu hai loại.",
+   "D": "Ba con số khác nhau không thể cùng đúng."
+  },
+  "meo": "Hai loại: trực tiếp, gián tiếp."
+ },
+ "ot-309": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "Quá độ trực tiếp từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đối với những nước đã trải qua chủ nghĩa tư bản phát triển",
+  "giai_thich": "Loại thứ hai là “Quá độ gián tiếp” (tr. 57), dành cho nước chưa trải qua chủ nghĩa tư bản phát triển.",
+  "sai": {
+   "B": "Tiệm tiến và đột biến không phải cách chia của giáo trình.",
+   "C": "“Đột biến” không có trong giáo trình.",
+   "D": "“Tiệm tiến” không có trong giáo trình."
+  },
+  "meo": "Trực tiếp với nước phát triển, gián tiếp với nước còn lại."
+ },
+ "ot-310": {
+  "chuong": 3,
+  "muc": "2.2",
+  "ten_muc": "Đặc điểm thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "59",
+  "bai": "c3-b3",
+  "trich": "thực chất của nó là việc giai cấp công nhân nắm và sử dụng quyền lực nhà nước trấn áp giai cấp tư sản, tiến hành xây dựng một xã hội không giai cấp",
+  "giai_thich": "Đề hỏi “thực chất” và giáo trình trả lời ngay trong câu đó: vừa trấn áp, vừa xây dựng.",
+  "sai": {
+   "A": "Giáo trình nói chức năng là thực hiện dân chủ với nhân dân, không phải bạo lực.",
+   "B": "Chuyên chính chỉ với phần tử thù địch, không phải với các giai cấp, tầng lớp khác.",
+   "D": "Lúc này giai cấp vô sản đã giành được chính quyền."
+  },
+  "meo": "Nắm quyền, trấn áp, xây xã hội không giai cấp."
+ },
+ "nh-118": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "chủ nghĩa cộng sản không phải là một trạng thái cần sáng tạo ra , không phải là một lý tưởng mà hiện thực phải tuân theo mà là kết quả của phong trào hiện thực",
+  "giai_thich": "Thứ tự trong câu là trạng thái, lý tưởng, hiện thực. Lý tưởng là cái “hiện thực phải khuôn theo”, nên đứng ở chỗ thứ hai.",
+  "sai": {
+   "A": "Đảo hai chữ đầu: không ai nói hiện thực phải khuôn theo một “trạng thái”.",
+   "C": "Đảo hai chữ sau.",
+   "D": "Sai cả ba vị trí."
+  },
+  "meo": "Trạng thái, lý tưởng, hiện thực.",
+  "ghi_chu": "Bảng đáp án của ngân hàng câu hỏi đảo hai chữ đầu. Giáo trình viết đúng thứ tự trạng thái rồi lý tưởng nên đáp án được sửa lại."
+ },
+ "9h-05": {
+  "chuong": 3,
+  "muc": "3.2.2",
+  "ten_muc": "Phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay",
+  "trang": "64",
+  "bai": "c3-b5",
+  "trich": "phấn đấu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại",
+  "giai_thich": "Đại hội XIII (2021) đặt mốc 2045, kỷ niệm 100 năm thành lập nước: trở thành nước phát triển, thu nhập cao.",
+  "sai": {
+   "A": "Thu nhập trung bình cao là mốc năm 2030.",
+   "C": "Không phải cách nói của văn kiện.",
+   "D": "Không phải cách nói của văn kiện."
+  },
+  "meo": "2030 trung bình cao, 2045 thu nhập cao.",
+  "ghi_chu": "Giáo trình in năm 2019 nên chỉ dừng ở Đại hội XII. Câu này lấy từ Văn kiện Đại hội XIII, bạn nên đối chiếu với văn kiện.",
+  "truc_tiep": false
+ },
+ "9h-16": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "60",
+  "bai": "c3-b4",
+  "trich": "Những tàn dư thực dân, phong kiến còn nhiều",
+  "giai_thich": "Đề hỏi ý sai. Giáo trình nói tàn dư còn nhiều, không phải đã bị xóa bỏ.",
+  "sai": {
+   "A": "Đúng, hậu quả chiến tranh còn nặng nề.",
+   "B": "Đúng, “lực lượng sản xuất rất thấp” (tr. 59).",
+   "D": "Đúng, các thế lực thù địch thường xuyên tìm cách phá hoại."
+  },
+  "meo": "Còn nhiều khác với bị xóa bỏ."
+ },
+ "9h-19": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "60",
+  "bai": "c3-b4",
+  "trich": "Con đường đi lên của nước ta là sự phát triển quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "giai_thich": "Văn kiện dùng chữ “chế độ”. Bỏ qua chế độ nghĩa là không để quan hệ sản xuất và kiến trúc thượng tầng tư bản chiếm vị trí thống trị.",
+  "sai": {
+   "A": "Sai chữ so với văn kiện.",
+   "C": "Sai chữ so với văn kiện.",
+   "D": "“Giai đoạn” là chữ trong câu của Lênin."
+  },
+  "meo": "Đại hội IX: bỏ qua chế độ."
+ },
+ "9h-27": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "61",
+  "bai": "c3-b4",
+  "trich": "ngoài phân phối theo lao động vẫn là chủ đạo còn phân phối theo mức độ đóng góp và quĩ phúc lợi xã hội",
+  "giai_thich": "Hình thức chính là phân phối theo lao động, tính bằng kết quả làm ra và hiệu quả. Góp vốn và phúc lợi chỉ là phần bổ sung.",
+  "sai": {
+   "B": "Theo nhu cầu là nguyên tắc của giai đoạn cao.",
+   "C": "Góp vốn không phải hình thức chủ đạo.",
+   "D": "Thiếu hẳn yếu tố lao động."
+  },
+  "meo": "Chủ đạo là lao động.",
+  "ghi_chu": "Giáo trình viết “phân phối theo lao động”, còn cụm “kết quả lao động, hiệu quả kinh tế” lấy từ văn kiện Đảng."
+ },
+ "ot-311": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "60",
+  "bai": "c3-b4",
+  "trich": "tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+  "giai_thich": "Bỏ qua vị trí thống trị, không phải bỏ sạch mọi thứ. Khoa học, công nghệ và kinh nghiệm quản lý vẫn phải học.",
+  "sai": {
+   "A": "Gần đúng nhưng không phải cách xác định của Đại hội IX.",
+   "C": "Thành tựu khoa học kỹ thuật thì phải kế thừa, không bỏ qua.",
+   "D": "Nước ta chưa từng qua chủ nghĩa tư bản, không có chuyện bỏ giai đoạn cao."
+  },
+  "meo": "Bỏ vị trí thống trị, giữ thành tựu."
+ },
+ "nh-101": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "60",
+  "bai": "c3-b4",
+  "trich": "tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
+  "giai_thich": "Cụm phải thuộc là “vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng”.",
+  "sai": {
+   "A": "Chỉ nói nhà nước, thiếu quan hệ sản xuất.",
+   "B": "Thành tựu kinh tế, công nghệ vẫn được kế thừa.",
+   "D": "Trong thời kỳ quá độ “vẫn còn quan hệ bóc lột và bị bóc lột” (tr. 61), chỉ là không giữ vai trò thống trị."
+  },
+  "meo": "Quan hệ sản xuất và kiến trúc thượng tầng."
+ },
+ "nh-112": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "60",
+  "bai": "c3-b4",
+  "trich": "tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất, xây dựng nền kinh tế hiện đại",
+  "giai_thich": "Phương án đúng chép nguyên văn Đại hội IX. Dấu hiệu là cụm “đặc biệt về khoa học và công nghệ”.",
+  "sai": {
+   "B": "Không phải kế thừa cả mô hình quản lý.",
+   "C": "Không kế thừa chính trị của chủ nghĩa tư bản.",
+   "D": "Đã có phương án đúng."
+  },
+  "meo": "Học khoa học, công nghệ của tư bản."
+ },
+ "nh-131": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "60",
+  "bai": "c3-b4",
+  "trich": "phản ánh xu thế phát triển của thời đại, phù hợp với quan điểm khoa học, cách mạng và sáng tạo của chủ nghĩa Mác - Lênin",
+  "giai_thich": "Tất yếu nghĩa là do khách quan: hợp với đất nước và hợp với xu thế thời đại. Nguyện vọng hay đường lối là chủ quan, không tự làm nên tất yếu.",
+  "sai": {
+   "A": "Đường lối đúng là vì nắm được cái tất yếu, không phải tạo ra nó.",
+   "B": "Lực lượng sản xuất nước ta lúc đó còn rất thấp.",
+   "D": "Nguyện vọng của dân là đúng nhưng chưa phải căn cứ khách quan."
+  },
+  "meo": "Tất yếu thì tìm lý do khách quan."
+ },
+ "ot-312": {
+  "chuong": 3,
+  "muc": "3.2.1",
+  "ten_muc": "Những đặc trưng bản chất của chủ nghĩa xã hội Việt Nam",
+  "trang": "61",
+  "bai": "c3-b5",
+  "trich": "đã phát triển mô hình chủ nghĩa xã hội Việt Nam với tám đặc trưng, trong đó có đặc trưng về mục tiêu, bản chất, nội dung",
+  "giai_thich": "Cương lĩnh năm 1991 có sáu đặc trưng, bản bổ sung năm 2011 có tám.",
+  "sai": {
+   "A": "Không khớp bản nào.",
+   "B": "Sáu là Cương lĩnh năm 1991.",
+   "C": "Bảy là số phương hướng của Cương lĩnh 1991, dễ nhầm."
+  },
+  "meo": "1991 sáu, 2011 tám."
+ },
+ "nh-110": {
+  "chuong": 3,
+  "muc": "3.2.1",
+  "ten_muc": "Những đặc trưng bản chất của chủ nghĩa xã hội Việt Nam",
+  "trang": "61",
+  "bai": "c3-b5",
+  "trich": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) đã phát triển mô hình chủ nghĩa xã hội Việt Nam với tám đặc trưng",
+  "giai_thich": "Văn kiện mới nhất mà giáo trình dùng là Cương lĩnh 2011, có tám đặc trưng.",
+  "sai": {
+   "A": "Không khớp bản nào.",
+   "B": "Sáu đặc trưng là Cương lĩnh năm 1991, đã được phát triển thêm.",
+   "C": "Không phải số đặc trưng trong giáo trình."
+  },
+  "meo": "1991 sáu, 2011 tám.",
+  "ghi_chu": "Bảng đáp án của ngân hàng câu hỏi ghi 6 vì soạn theo Cương lĩnh năm 1991. Giáo trình hiện tại dùng Cương lĩnh 2011 với 8 đặc trưng nên đáp án được sửa lại."
+ },
+ "nh-111": {
+  "chuong": 3,
+  "muc": "3.2.1",
+  "ten_muc": "Những đặc trưng bản chất của chủ nghĩa xã hội Việt Nam",
+  "trang": "61",
+  "bai": "c3-b5",
+  "trich": "Đến Đại hội VII, nhận thức của Đảng Cộng sản Việt Nam về chủ nghĩa xã hội và con đường đi lên chủ nghĩa đã sáng tỏ hơn",
+  "giai_thich": "Đại hội VII họp năm 1991, cùng năm với “Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991)” (tr. 61).",
+  "sai": {
+   "A": "Đại hội IV (1976) mới dừng ở mức định hướng.",
+   "B": "Đại hội VI (1986) mở đầu đổi mới.",
+   "D": "Đại hội VIII họp sau đó."
+  },
+  "meo": "Đại hội VII, 1991, Cương lĩnh."
+ },
+ "nh-162": {
+  "chuong": 3,
+  "muc": "3.2.1",
+  "ten_muc": "Những đặc trưng bản chất của chủ nghĩa xã hội Việt Nam",
+  "trang": "61",
+  "bai": "c3-b5",
+  "trich": "Đến Đại hội VII, nhận thức của Đảng Cộng sản Việt Nam về chủ nghĩa xã hội và con đường đi lên chủ nghĩa đã sáng tỏ hơn",
+  "giai_thich": "Đại hội VII (1991) thông qua Cương lĩnh, lần đầu nêu các đặc trưng của chủ nghĩa xã hội mà nhân dân ta xây dựng. Năm 2011 các đặc trưng này được bổ sung thành tám.",
+  "sai": {
+   "A": "Đại hội VI mở đầu đổi mới, chưa nêu các đặc trưng.",
+   "C": "Đại hội VIII họp sau.",
+   "D": "Đại hội IX làm rõ con đường bỏ qua chế độ tư bản chủ nghĩa."
+  },
+  "meo": "Đặc trưng ra đời cùng Cương lĩnh 1991."
+ }
+}
