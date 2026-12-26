@@ -1,0 +1,323 @@
+# -*- coding: utf-8 -*-
+"""Sinh data.json cho web ôn thi.
+
+- qs, exams, n: đọc src/bank.json và src/exams.json (đề do tools/tao_de.py sinh ra).
+- lessons: đọc src/lessons/*.md (front-matter + "# VỞ GHI" + "# SƠ ĐỒ"),
+  src/lesson_questions.json và src/flashcards.txt.
+Chạy:  python tools/build.py      (cần: pip install markdown)
+"""
+import json, re, html, pathlib, sys
+import markdown
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SRC = ROOT / 'src'
+
+# ---------------------------------------------------------------- qs, exams
+Q = json.load(open(SRC / 'bank.json', encoding='utf-8'))
+E = json.load(open(SRC / 'exams.json', encoding='utf-8'))
+qs = {q['id']: dict(c=q['ch'], t=q['type'][0], q=q['q'], o=q['opts'], a=q['ans'], e=q['ex'], f=q['flag'], s=q['src']) for q in Q}
+exams = []
+for ch in '1234567':
+    for i, t in enumerate(E['practice'][ch], 1):
+        exams.append(dict(id=f'c{ch}-{i}', kind='chuong', ch=int(ch), name=f'Chương {ch} – Đề {i}', min=30, qs=t))
+for i, t in enumerate(E['mocks'], 1):
+    exams.append(dict(id=f'tt-{i}', kind='thithu', name=f'Thi thử – Đề {i}', min=50, qs=t))
+meta = {'HK211 ca 7h': ('hk211-7h', 'Học kỳ 211 · ca 7h00', '09/12/2021 · được dùng tài liệu', 50),
+        'HK211 ca 9h': ('hk211-9h', 'Học kỳ 211 · ca 9h00', '09/12/2021 · được dùng tài liệu', 50),
+        'HK203': ('hk203', 'Học kỳ 203', 'Đề gốc 40 câu, bản còn lại có 38 câu (thiếu câu 4 và câu 22)', 60),
+        'HK202': ('hk202', 'Học kỳ 202 · đề không đầy đủ', 'Chỉ còn câu 15 đến câu 40 của đề 40 câu · đề gốc 60 phút', 39)}
+for src in meta:
+    sid, name, note, mins = meta[src]
+    exams.append(dict(id=sid, kind='that', name=name, note=note, min=mins, qs=E['real'][src]))
+
+# ---------------------------------------------------------------- danh sách bài
+CHUONG = {1: 'Nhập môn Chủ nghĩa xã hội khoa học',
+          2: 'Sứ mệnh lịch sử của giai cấp công nhân',
+          3: 'Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội',
+          4: 'Dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa',
+          5: 'Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội',
+          6: 'Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội',
+          7: 'Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội'}
+BAI = [  # id, tên, mục giáo trình (bản 2019)
+ ('c1-b1', 'Hoàn cảnh ra đời của chủ nghĩa xã hội khoa học', 'mục 1, 1.1, tr. 7–10'),
+ ('c1-b2', 'Vai trò của Mác, Ăngghen và ba phát kiến vĩ đại', 'mục 1.2, tr. 10–12'),
+ ('c1-b3', 'Các giai đoạn phát triển của chủ nghĩa xã hội khoa học', 'mục 2, tr. 12–21'),
+ ('c1-b4', 'Đối tượng, phương pháp và ý nghĩa nghiên cứu', 'mục 3, tr. 21–25'),
+ ('c2-b1', 'Khái niệm và đặc điểm của giai cấp công nhân', 'mục 1.1, tr. 27–30'),
+ ('c2-b2', 'Nội dung và đặc điểm sứ mệnh lịch sử', 'mục 1.2, tr. 30–33'),
+ ('c2-b3', 'Điều kiện thực hiện sứ mệnh lịch sử', 'mục 1.3, tr. 33–36'),
+ ('c2-b4', 'Giai cấp công nhân và sứ mệnh hiện nay', 'mục 2, tr. 36–40'),
+ ('c2-b5', 'Sứ mệnh lịch sử của giai cấp công nhân Việt Nam', 'mục 3, tr. 40–46'),
+ ('c3-b1', 'Chủ nghĩa xã hội và điều kiện ra đời', 'mục 1.1, 1.2, tr. 48–51'),
+ ('c3-b2', 'Những đặc trưng cơ bản của chủ nghĩa xã hội', 'mục 1.3, tr. 51–56'),
+ ('c3-b3', 'Thời kỳ quá độ lên chủ nghĩa xã hội', 'mục 2, tr. 57–59'),
+ ('c3-b4', 'Quá độ ở Việt Nam bỏ qua chế độ tư bản chủ nghĩa', 'mục 3.1, tr. 59–61'),
+ ('c3-b5', 'Đặc trưng và phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam', 'mục 3.2, tr. 61–66'),
+ ('c4-b1', 'Dân chủ: quan niệm và lịch sử', 'mục 1.1, tr. 68–72'),
+ ('c4-b2', 'Dân chủ xã hội chủ nghĩa: ra đời và bản chất', 'mục 1.2, tr. 72–76'),
+ ('c4-b3', 'Nhà nước xã hội chủ nghĩa', 'mục 2, tr. 76–80'),
+ ('c4-b4', 'Dân chủ xã hội chủ nghĩa ở Việt Nam', 'mục 3.1, 3.3.1, tr. 80–83, 85–87'),
+ ('c4-b5', 'Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam', 'mục 3.2, 3.3.2, tr. 83–88'),
+ ('c5-b1', 'Cơ cấu xã hội – giai cấp trong thời kỳ quá độ', 'mục 1, tr. 89–92'),
+ ('c5-b2', 'Liên minh giai cấp, tầng lớp trong thời kỳ quá độ', 'mục 2, tr. 93–95'),
+ ('c5-b3', 'Cơ cấu và liên minh giai cấp ở Việt Nam', 'mục 3, tr. 95–103'),
+ ('c6-b1', 'Dân tộc và Cương lĩnh dân tộc của Lênin', 'mục 1.1, tr. 105–109'),
+ ('c6-b2', 'Dân tộc và chính sách dân tộc ở Việt Nam', 'mục 1.2, tr. 109–113'),
+ ('c6-b3', 'Tôn giáo: bản chất và nguồn gốc', 'mục 2.1, tr. 113–115'),
+ ('c6-b4', 'Tính chất của tôn giáo và nguyên tắc giải quyết', 'mục 2.1, tr. 115–118'),
+ ('c6-b5', 'Tôn giáo ở Việt Nam và quan hệ dân tộc – tôn giáo', 'mục 2.2, 3, tr. 118–126'),
+ ('c7-b1', 'Khái niệm và vị trí của gia đình', 'mục 1.1, 1.2, tr. 128–131'),
+ ('c7-b2', 'Chức năng cơ bản của gia đình', 'mục 1.3, tr. 131–133'),
+ ('c7-b3', 'Cơ sở xây dựng gia đình trong thời kỳ quá độ', 'mục 2, tr. 133–137'),
+ ('c7-b4', 'Biến đổi và phương hướng xây dựng gia đình Việt Nam', 'mục 3, tr. 137–143'),
+]
+
+# ---------------------------------------------------------------- inline & markdown
+def inline(s):
+    """Chữ trong ô sơ đồ: escape HTML rồi xử lý **đậm**, *nghiêng*, ==vàng==, !!hồng!!, %%xanh%%."""
+    s = html.escape(s.strip(), quote=False)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
+    s = re.sub(r'(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)', r'<i>\1</i>', s)
+    return hl(s)
+
+
+def hl(s):
+    s = re.sub(r'==(.+?)==', r'<mark class="y">\1</mark>', s)
+    s = re.sub(r'!!(.+?)!!', r'<mark class="p">\1</mark>', s)
+    s = re.sub(r'%%(.+?)%%', r'<mark class="g">\1</mark>', s)
+    return s
+
+
+BOX = {'dinh-nghia': ('dn', 'Định nghĩa'), 'vi-du': ('vd', 'Ví dụ'), 'bay': ('bay', 'Bẫy trong đề'),
+       'cach-doc': ('cd', 'Cách đọc'), 'meo': ('meo', 'Mẹo nhớ')}
+
+
+def md(text):
+    """Markdown khối (vở ghi, chữ giải thích) + highlight + các khối :::."""
+    parts, out = {}, []
+    lines = text.split('\n')
+    i = 0
+    while i < len(lines):
+        m = re.match(r'^:::\s*([a-z-]+)\s*(.*)$', lines[i])
+        if m and m.group(1) in BOX:
+            j = i + 1
+            while j < len(lines) and lines[j].strip() != ':::':
+                j += 1
+            cls, label = BOX[m.group(1)]
+            label = m.group(2).strip() or label
+            key = f'BLOCKX{len(parts)}X'
+            parts[key] = (f'<div class="kh {cls}"><span class="kh-l">{html.escape(label)}</span>'
+                          + md('\n'.join(lines[i + 1:j])) + '</div>')
+            out += ['', key, '']
+            i = j + 1
+            continue
+        out.append(lines[i])
+        i += 1
+    src = '\n'.join(out)
+    src = re.sub(r'^  (- |\d+\. )', r'    \1', src, flags=re.M)
+    h = markdown.markdown(hl(src), extensions=['tables', 'sane_lists'])
+    for k, v in parts.items():
+        h = h.replace(f'<p>{k}</p>', v)
+    return h
+
+
+# ---------------------------------------------------------------- khối ```sodo
+KIEU = {'cay-doc', 'cay-ngang', 'chuoi', 'hai-chieu', 'vong', 'so-sanh'}
+
+
+def parse_attrs(t):
+    m = re.search(r'\{([^{}]*)\}\s*$', t)
+    a = {}
+    if m:
+        t = t[:m.start()].rstrip()
+        for kv in m.group(1).split(';'):
+            if ':' in kv:
+                k, v = kv.split(':', 1)
+                a[k.strip()] = v.strip()
+    return t, a
+
+
+def parse_list(lines):
+    """Danh sách thụt 2 dấu cách mỗi cấp -> cây {t, canh, ngoac, c}."""
+    root = {'c': []}
+    stack = [(-1, root)]
+    for ln in lines:
+        m = re.match(r'^(\s*)- (.*)$', ln)
+        if not m:
+            raise ValueError('Dòng không đúng cú pháp danh sách: ' + ln)
+        ind = len(m.group(1).replace('\t', '  ')) // 2
+        text, a = parse_attrs(m.group(2))
+        node = {'t': inline(text), 'c': []}
+        if 'canh' in a: node['canh'] = inline(a['canh'])
+        if 'ngoac' in a: node['ngoac'] = inline(a['ngoac'])
+        while stack[-1][0] >= ind:
+            stack.pop()
+        stack[-1][1]['c'].append(node)
+        stack.append((ind, node))
+    return root['c']
+
+
+def parse_sodo(body, where):
+    lines = body.split('\n')
+    d = {'loai': 'so-do'}
+    keys, items, table, side = {}, [], [], []
+    i = 0
+    while i < len(lines):
+        ln = lines[i]
+        if not ln.strip():
+            i += 1; continue
+        m = re.match(r'^([a-z-]+):\s*(.*)$', ln)
+        if m and not ln.startswith(' '):
+            k, v = m.group(1), m.group(2)
+            if k == 'ghi-chu-ben':
+                i += 1
+                while i < len(lines) and (lines[i].startswith('  ') or not lines[i].strip()):
+                    side.append(lines[i][2:]); i += 1
+                continue
+            keys[k] = v
+        elif ln.lstrip().startswith('- '):
+            items.append(ln)
+        elif ln.strip().startswith('|'):
+            table.append(ln.strip())
+        else:
+            raise ValueError(f'{where}: không hiểu dòng "{ln}"')
+        i += 1
+    k = keys.get('kieu')
+    if k not in KIEU:
+        raise ValueError(f'{where}: kieu "{k}" không hợp lệ')
+    d['kieu'] = k
+    if 'tieu-de' in keys: d['tieu_de'] = inline(keys['tieu-de'])
+    if side: d['ghi_chu_ben'] = md('\n'.join(side))
+    if k in ('cay-doc', 'cay-ngang'):
+        tree = parse_list(items)
+        if len(tree) != 1:
+            raise ValueError(f'{where}: cây phải có đúng 1 gốc')
+        d['du_lieu'] = tree[0]
+    elif k in ('chuoi', 'vong'):
+        d['du_lieu'] = {'c': parse_list(items)}
+    elif k == 'hai-chieu':
+        d['du_lieu'] = {x: inline(keys[x]) for x in ('trai', 'phai', 'di', 've') if x in keys}
+        for x in ('trai-ct', 'phai-ct'):
+            if x in keys: d['du_lieu'][x.replace('-', '_')] = inline(keys[x])
+    elif k == 'so-sanh':
+        rows = [[inline(c) for c in r.strip('|').split('|')] for r in table if not re.match(r'^\|[\s:|-]+\|$', r)]
+        d['du_lieu'] = {'dau': rows[0], 'hang': rows[1:]}
+    return d
+
+
+def count_boxes(n):
+    return 1 + sum(count_boxes(c) for c in n.get('c', []))
+
+
+def parse_sodo_part(text, where):
+    out, buf = [], []
+    pat = re.compile(r'^```sodo\s*\n(.*?)^```\s*$', re.S | re.M)
+    pos = 0
+    for m in pat.finditer(text):
+        add_chu(out, text[pos:m.start()])
+        out.append(parse_sodo(m.group(1), where))
+        pos = m.end()
+    add_chu(out, text[pos:])
+    return out
+
+
+def add_chu(out, chunk):
+    # mỗi "## Tiêu đề" mở một thẻ sơ đồ mới: tách để phần chữ luôn bắt đầu bằng <h2> nếu có
+    for part in re.split(r'(?m)^(?=## )', chunk):
+        if part.strip(): out.append({'loai': 'chu', 'html': md(part)})
+
+
+# ---------------------------------------------------------------- bài
+def front(text):
+    m = re.match(r'^---\n(.*?)\n---\n', text, re.S)
+    fm = {}
+    for ln in m.group(1).split('\n'):
+        k, v = ln.split(':', 1); fm[k.strip()] = v.strip()
+    return fm, text[m.end():]
+
+
+LQ = json.load(open(SRC / 'lesson_questions.json', encoding='utf-8'))
+fc_by = {}
+for l in open(SRC / 'flashcards.txt', encoding='utf-8'):  # mỗi dòng: bài|câu hỏi|trả lời
+    if l.strip():
+        lid, hoi, dap = l.strip().split('|')
+        fc_by.setdefault(lid, []).append({'q': hoi, 'a': dap})
+
+lessons, warn = [], []
+for lid, ten, gt in BAI:
+    ch, b = int(lid[1]), int(lid.split('-b')[1])
+    L = dict(id=lid, ch=ch, b=b, ten=ten, gt=gt, html='', sodo=[], qids=LQ.get(lid, []), fc=fc_by.get(lid, []), ready=False)
+    p = SRC / 'lessons' / f'{lid}.md'
+    if p.exists():
+        fm, body = front(p.read_text(encoding='utf-8'))
+        if fm.get('id') != lid:
+            raise ValueError(f'{p.name}: id trong front-matter khác tên file')
+        L['ten'], L['gt'] = fm.get('ten', ten), fm.get('giao_trinh', gt)
+        m = re.match(r'\s*# VỞ GHI\s*\n(.*?)^# SƠ ĐỒ\s*\n(.*)$', body, re.S | re.M)
+        if not m:
+            raise ValueError(f'{p.name}: thiếu "# VỞ GHI" hoặc "# SƠ ĐỒ"')
+        h = md(m.group(1))
+        L['html'] = ''.join('<section class="page">' + s + '</section>' for s in re.split(r'(?=<h2>)', h) if s.strip())
+        L['sodo'] = parse_sodo_part(m.group(2), p.name)
+        L['ready'] = True
+        for k in re.findall(r'CẦN KIỂM TRA:([^>]*)-->', p.read_text(encoding='utf-8')):
+            warn.append(f'{lid}: CẦN KIỂM TRA:{k.strip()}')
+    lessons.append(L)
+
+# ---------------------------------------------------------------- lời giải thích (src/giai_thich/c1..c7.json)
+# Viết một lần cho mỗi câu gốc. Câu trùng ở đề khác có thể xếp phương án theo thứ tự khác,
+# nên chữ cái A/B/C/D được đổi theo nội dung phương án. Không khớp được thì câu đó phải viết riêng.
+GT = {}
+for ch in range(1, 8):
+    p = SRC / 'giai_thich' / f'c{ch}.json'
+    if p.exists(): GT.update(json.loads(p.read_text(encoding='utf-8')))
+QB = {q['id']: q for q in Q}
+
+
+def chuan(s):
+    return re.sub(r'[\W_]+', ' ', s.lower()).strip()
+
+
+def giai_thich(q):
+    g = GT.get(q['id'])
+    doi = {c: c for c in 'ABCDEFGH'}
+    if not g:
+        g = GT.get(q['group'])
+        if not g: return None
+        goc = QB[q['group']]
+        moi = {chuan(o): 'ABCDEFGH'[i] for i, o in enumerate(q['opts'])}
+        doi = {'ABCDEFGH'[i]: moi.get(chuan(o)) for i, o in enumerate(goc['opts'])}
+        if None in doi.values() or len(q['opts']) != len(goc['opts']) or \
+                {doi['ABCDEFGH'[a]] for a in goc['ans']} != {'ABCDEFGH'[a] for a in q['ans']}:
+            warn.append(f'{q["id"]}: phương án khác câu gốc {q["group"]}, cần lời giải thích riêng')
+            return None
+    sx = lambda d: dict(sorted((doi[k], v) for k, v in d.items()))
+    r = dict(n=f'Trang {g["trang"]} · Chương {g["chuong"]} · Mục {g["muc"]}: {g["ten_muc"]}', b=g['bai'],
+             tr=g['trich'], gt=g['giai_thich'], s=sx(g['sai']))
+    if g.get('dung'): r['d'] = sx(g['dung'])
+    if g.get('truc_tiep') is False: r['kt'] = 1
+    if g.get('meo'): r['m'] = g['meo']
+    if g.get('ghi_chu'): r['k'] = g['ghi_chu']
+    return r
+
+
+for q in Q:
+    g = giai_thich(q)
+    if g: qs[q['id']]['g'] = g
+
+# ---------------------------------------------------------------- ghi file
+# câu -> bài học; câu trùng giữa các đề đi theo câu đại diện (group)
+q2l = {i: lid for lid, ids in LQ.items() for i in ids}
+ql = {q['id']: q2l[q['id'] if q['id'] in q2l else q['group']] for q in Q}
+data = dict(n=len([q for q in Q if q['group'] == q['id']]), qs=qs, exams=exams, chuong=CHUONG, lessons=lessons, ql=ql)
+s = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+(ROOT / 'data.json').write_text(s, encoding='utf-8')
+ready = [l for l in lessons if l['ready']]
+print(len(s) // 1024, 'KB ·', len(exams), 'đề ·', len(qs), 'câu ·', f'{len(ready)}/{len(lessons)} bài đã soạn ·', sum('g' in q for q in qs.values()), 'câu có lời giải thích mới')
+kinds = {}
+for l in ready:
+    nd = [x for x in l['sodo'] if x['loai'] == 'so-do']
+    for x in nd: kinds[x['kieu']] = kinds.get(x['kieu'], 0) + 1
+    print(f"  {l['id']}: {len(nd)} sơ đồ ({', '.join(x['kieu'] for x in nd)}) · {len(l['qids'])} câu thi · {len(l['fc'])} thẻ")
+print('  Số sơ đồ theo kiểu:', kinds)
+for w in warn: print('  ⚠', w)
