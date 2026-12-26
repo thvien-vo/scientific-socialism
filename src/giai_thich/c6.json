@@ -1,0 +1,836 @@
+{
+ "nh-066": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "105",
+  "bai": "c6-b1",
+  "trich": "Dân tộc (nation) hay quốc gia dân tộc là cộng đồng chính trị - xã hội có những đặc trưng cơ bản sau đây",
+  "giai_thich": "Đủ chung lãnh thổ, kinh tế, ngôn ngữ và văn hóa thì gọi là dân tộc. Đây là hình thức cộng đồng cao nhất trong chuỗi thị tộc, bộ lạc, bộ tộc, dân tộc.",
+  "sai": {
+   "A": "Bộ lạc ra đời sớm, chưa có kinh tế và lãnh thổ chung ổn định.",
+   "C": "Quốc gia nhấn vào nhà nước và chủ quyền, không phải cộng đồng người.",
+   "D": "Bộ tộc là bước trước dân tộc, liên kết còn lỏng."
+  },
+  "meo": "Thị tộc, bộ lạc, bộ tộc, dân tộc."
+ },
+ "203-35": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "107",
+  "bai": "c6-b1",
+  "trich": "Đồng thời căn cứ vào ba tiêu chí này để xem xét và phân định các tộc người ở Việt Nam hiện nay",
+  "giai_thich": "Ba tiêu chí nêu ngay trước đó là cộng đồng về ngôn ngữ, cộng đồng về văn hóa và ý thức tự giác tộc người.",
+  "sai": {
+   "A": "Nguồn gốc hình thành không phải tiêu chí riêng.",
+   "B": "Tộc danh nằm trong ý thức tự giác, và còn thiếu ngôn ngữ.",
+   "D": "Số lượng người chỉ dùng để chia đa số, thiểu số."
+  },
+  "meo": "Tiếng nói, văn hóa, tự nhận mình."
+ },
+ "203-32": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "106",
+  "bai": "c6-b1",
+  "trich": "Vận mệnh dân tộc một phần rất quan trọng gắn với việc xác lập và bảo vệ lãnh thổ quốc gia dân tộc",
+  "giai_thich": "Mất lãnh thổ thì dân tộc mất chỗ sống, nên việc này gắn với vận mệnh dân tộc.",
+  "sai": {
+   "A": "Bản sắc gắn với văn hóa.",
+   "B": "Không phải chữ của giáo trình.",
+   "C": "Không phải chữ của giáo trình."
+  },
+  "meo": "Còn đất còn dân tộc: vận mệnh."
+ },
+ "203-30": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "107",
+  "bai": "c6-b1",
+  "trich": "do sự phát triển của lực lượng sản xuất, của khoa học và công nghệ, của giao lưu kinh tế và văn hoá trong xã hội tư bản chủ nghĩa đã làm xuất hiện nhu cầu xóa bỏ hàng rào ngăn cách giữa các dân tộc",
+  "giai_thich": "Đây là xu hướng thứ hai, xu hướng xích lại gần nhau. Làm ăn, buôn bán, khoa học phát triển thì các dân tộc cần nhau hơn.",
+  "sai": {
+   "A": "Là nguyên nhân của xu hướng tách ra.",
+   "B": "Cũng thuộc xu hướng tách ra.",
+   "C": "Mong muốn không phải nguyên nhân giáo trình nêu."
+  },
+  "meo": "Tách ra vì ý thức dân tộc, liên hiệp vì kinh tế, khoa học."
+ },
+ "203-15": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "108",
+  "bai": "c6-b1",
+  "trich": "Quyền tự quyết dân tộc không đồng nhất với “quyền” của các tộc người thiểu số trong một quốc gia đa tộc người, nhất là việc phân lập thành quốc gia độc lập",
+  "giai_thich": "Đề hỏi câu sai. Quyền tự quyết là của quốc gia dân tộc, không phải của từng tộc người trong một nước.",
+  "sai": {
+   "B": "Đúng, giáo trình ghi “quyền tách ra thành lập một quốc gia dân tộc độc lập” (tr. 108).",
+   "C": "Đúng, đây là định nghĩa quyền tự quyết.",
+   "D": "Đúng, các dân tộc được tự nguyện liên hiệp trên cơ sở bình đẳng."
+  },
+  "meo": "Có chữ “tộc người thiểu số” đòi tách nước là sai."
+ },
+ "203-27": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "109",
+  "bai": "c6-b1",
+  "trich": "nội dung này vừa là nội dung chủ yếu vừa là giải pháp quan trọng để liên kết các nội dung của Cương lĩnh dân tộc thành một chỉnh thể",
+  "giai_thich": "“Nội dung này” là nội dung thứ ba: “Liên hiệp công nhân tất cả các dân tộc”.",
+  "sai": {
+   "A": "Bình đẳng là nội dung thứ nhất.",
+   "B": "Thiếu chữ “công nhân”.",
+   "C": "Giáo trình dùng chữ “liên hiệp” cho tên nội dung."
+  },
+  "meo": "Ba nội dung: bình đẳng, tự quyết, liên hiệp công nhân."
+ },
+ "nh-173": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "108",
+  "bai": "c6-b1",
+  "trich": "“Các dân tộc hoàn toàn bình đẳng, các dân tộc được quyền tự quyết, liên hiệp công nhân tất cả các dân tộc lại”",
+  "giai_thich": "Câu này phải thuộc nguyên văn. Phương án đúng giữ đủ thứ tự và đủ chữ.",
+  "sai": {
+   "B": "Có “đoàn kết”, thiếu quyền tự quyết.",
+   "C": "Đảo thứ tự và thiếu chữ “hoàn toàn”.",
+   "D": "“Công nhân các nước” khác với “công nhân tất cả các dân tộc”."
+  },
+  "meo": "Hoàn toàn bình đẳng, được tự quyết, liên hiệp công nhân."
+ },
+ "nh-174": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "108",
+  "bai": "c6-b1",
+  "trich": "V.I.Lênin đặc biệt chú trọng quyền tự quyết của các dân tộc bị áp bức, các dân tộc phụ thuộc",
+  "giai_thich": "Quyền dân tộc tự quyết là nội dung V.I.Lênin nêu trong Cương lĩnh dân tộc, và ông cũng viết tác phẩm mang tên này.",
+  "sai": {
+   "A": "C.Mác không viết tác phẩm này.",
+   "B": "Hai ông không viết tác phẩm này.",
+   "D": "Xtalin không viết tác phẩm này."
+  },
+  "meo": "Tự quyết dân tộc đi với Lênin.",
+  "ghi_chu": "Giáo trình không nhắc tên tác phẩm, chỉ nêu quan điểm của V.I.Lênin.",
+  "truc_tiep": false
+ },
+ "nh-176": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "108",
+  "bai": "c6-b1",
+  "trich": "quyền tự lựa chọn chế độ chính trị và con đường phát triển của dân tộc mình",
+  "giai_thich": "Giáo trình viết “con đường phát triển”, chỗ trống đứng ngay trước chữ “phát triển”.",
+  "sai": {
+   "A": "Sai chữ so với giáo trình.",
+   "C": "Sai chữ so với giáo trình.",
+   "D": "Sai chữ so với giáo trình."
+  },
+  "meo": "Chế độ chính trị và con đường phát triển."
+ },
+ "nh-178": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "108",
+  "bai": "c6-b1",
+  "trich": "Đó là quyền của các dân tộc tự quyết định lấy vận mệnh của dân tộc mình, quyền tự lựa chọn chế độ chính trị",
+  "giai_thich": "Có quyền quyết định về chính trị thì mới quyết được kinh tế, văn hóa.",
+  "sai": {
+   "B": "Kinh tế đi sau khi đã tự chủ về chính trị.",
+   "C": "Văn hóa cũng vậy.",
+   "D": "Lãnh thổ là điều kiện tồn tại, không phải nội dung được nêu đầu tiên."
+  },
+  "meo": "Tự quyết chính trị đi trước.",
+  "ghi_chu": "Giáo trình nêu quyền lựa chọn chế độ chính trị nhưng không nói thẳng là “cơ bản nhất”."
+ },
+ "203-36": {
+  "chuong": 6,
+  "muc": "1.2",
+  "ten_muc": "Dân tộc và quan hệ dân tộc ở Việt Nam",
+  "trang": "110",
+  "bai": "c6-b2",
+  "trich": "Muốn thực hiện bình đẳng dân tộc, phải từng bước giảm, tiến tới xoá bỏ khoảng cách phát triển giữa các dân tộc về kinh tế, văn hóa, xã hội",
+  "giai_thich": "Bình đẳng trên giấy chưa đủ. Phải làm cho mức sống và trình độ gần nhau thì mới bình đẳng thật.",
+  "sai": {
+   "A": "Giúp tư liệu sinh hoạt chỉ là trước mắt.",
+   "B": "Chống kỳ thị là cần nhưng chưa xóa được khoảng cách.",
+   "D": "Chỉ là một phần của khoảng cách."
+  },
+  "meo": "Bình đẳng thật là xóa khoảng cách."
+ },
+ "nh-179": {
+  "chuong": 6,
+  "muc": "1.2",
+  "ten_muc": "Dân tộc và quan hệ dân tộc ở Việt Nam",
+  "trang": "110",
+  "bai": "c6-b2",
+  "trich": "Muốn thực hiện bình đẳng dân tộc, phải từng bước giảm, tiến tới xoá bỏ khoảng cách phát triển giữa các dân tộc về kinh tế, văn hóa, xã hội",
+  "giai_thich": "Luật chỉ cho quyền, còn chênh lệch phải xóa bằng phát triển thực tế.",
+  "sai": {
+   "A": "Có luật rồi vẫn cần làm trên thực tế.",
+   "B": "Là việc cần làm nhưng không phải cơ bản nhất.",
+   "C": "Chỉ là một mặt của việc xóa chênh lệch."
+  },
+  "meo": "Bình đẳng thật là xóa chênh lệch."
+ },
+ "nh-180": {
+  "chuong": 6,
+  "muc": "1.2",
+  "ten_muc": "Dân tộc và quan hệ dân tộc ở Việt Nam",
+  "trang": "109",
+  "bai": "c6-b2",
+  "trich": "Việt Nam có 54 dân tộc, trong đó, dân tộc người Kinh có 73.594.341 người chiếm 85,7% dân số cả nước",
+  "giai_thich": "Con số cần nhớ: 54 dân tộc, gồm người Kinh và 53 dân tộc thiểu số.",
+  "sai": {
+   "A": "Sai số liệu.",
+   "B": "Sai số liệu.",
+   "D": "Sai số liệu."
+  },
+  "meo": "54 = 1 + 53."
+ },
+ "nh-182": {
+  "chuong": 6,
+  "muc": "1.2",
+  "ten_muc": "Dân tộc và quan hệ dân tộc ở Việt Nam",
+  "trang": "110",
+  "bai": "c6-b2",
+  "trich": "Các dân tộc Việt Nam có truyền thống đoàn kết gắn bó lâu đời trong cộng đồng dân tộc - quốc gia thống nhất",
+  "giai_thich": "Đề hỏi đặc trưng trong “quan hệ” giữa các dân tộc. Quan hệ đó là cố kết, đoàn kết trong một cộng đồng.",
+  "sai": {
+   "A": "Nói về nơi cư trú, không phải quan hệ.",
+   "C": "Nói về trình độ phát triển.",
+   "D": "Nói về văn hóa."
+  },
+  "meo": "Hỏi quan hệ thì chọn đoàn kết."
+ },
+ "nh-184": {
+  "chuong": 6,
+  "muc": "1.2.2",
+  "ten_muc": "Quan điểm và chính sách dân tộc của Đảng, Nhà nước Việt Nam",
+  "trang": "113",
+  "bai": "c6-b2",
+  "trich": "Phát triển kinh tế - xã hội của các dân tộc là nền tảng để tăng cường đoàn kết và thực hiện quyền bình đẳng dân tộc",
+  "giai_thich": "Kinh tế là nền tảng của đoàn kết. Trong bốn phương án chỉ có một phương án nói về phát triển kinh tế.",
+  "sai": {
+   "A": "Đúng nhưng không phải nền tảng.",
+   "B": "Đúng nhưng là mục tiêu cần đạt.",
+   "D": "Đúng nhưng là một việc cụ thể khác."
+  },
+  "meo": "Nền tảng của đoàn kết là kinh tế.",
+  "ghi_chu": "Giáo trình nói “phát triển kinh tế - xã hội”, không nói riêng “kinh tế hàng hóa”; đáp án theo bảng đáp án của ngân hàng câu hỏi."
+ },
+ "nh-175": {
+  "chuong": 6,
+  "muc": "3.1",
+  "ten_muc": "Đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam",
+  "trang": "124",
+  "bai": "c6-b5",
+  "trich": "Các thế lực xấu, thù địch đã triệt để lợi dụng những vấn đề này, kết hợp với những hoạt động trong nước ta về dân tộc và tín ngưỡng, tôn giáo với âm mưu tạo ra những “điểm nóng”, gây mất ổn định xã hội",
+  "giai_thich": "“Diễn biến hòa bình” đánh vào mọi mặt, từ kinh tế, chính trị tới văn hóa, lối sống. Vì vậy chọn phương án gộp.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Diễn biến hòa bình đánh trên mọi mặt."
+ },
+ "7h-21": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "113",
+  "bai": "c6-b3",
+  "trich": "Chủ nghĩa Mác - Lênin cho rằng tôn giáo là một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan",
+  "giai_thich": "Câu của Ăngghen được trích ở mục “Bản chất của tôn giáo”. Câu đó trả lời câu hỏi tôn giáo là gì.",
+  "sai": {
+   "A": "Nguồn gốc trả lời tôn giáo từ đâu ra.",
+   "B": "Thế giới quan của tôn giáo là duy tâm, nói ở đoạn khác.",
+   "D": "Tính lịch sử nói tôn giáo biến đổi theo thời gian."
+  },
+  "meo": "“Phản ánh hư ảo” là bản chất."
+ },
+ "7h-34": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Tôn giáo là một hiện tượng xã hội - văn hoá do con người sáng tạo ra",
+  "giai_thich": "Giáo trình thêm rằng “các tôn giáo mang thế giới quan duy tâm” (tr. 114). Phương án đúng gộp hai ý này.",
+  "sai": {
+   "B": "Đây là vai trò, không phải bản chất.",
+   "C": "Ngược lại, con người sáng tạo ra thần linh.",
+   "D": "Thiếu chữ “hư ảo”; ý thức nào cũng phản ánh hiện thực."
+  },
+  "meo": "Con người tạo ra tôn giáo."
+ },
+ "nh-186": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "113",
+  "bai": "c6-b3",
+  "trich": "tôn giáo là một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan. Thông qua sự phản ánh đó, các lực lượng tự nhiên và xã hội trở thành siêu nhiên, thần bí",
+  "giai_thich": "Từ khóa là “hư ảo”. Phương án nào thiếu chữ này thì chưa nói được bản chất tôn giáo.",
+  "sai": {
+   "A": "Thiếu “hư ảo”.",
+   "B": "Thiếu “hư ảo” và chỉ nói về xã hội.",
+   "D": "Hai phương án kia thiếu ý nên không gộp được."
+  },
+  "meo": "Bản chất tôn giáo: phản ánh hư ảo."
+ },
+ "nh-194": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "113",
+  "bai": "c6-b3",
+  "trich": "tôn giáo là một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan",
+  "giai_thich": "Chỗ trống đứng trước “khách quan”. Cụm trong giáo trình là “hiện thực khách quan”.",
+  "sai": {
+   "A": "Sai chữ so với giáo trình.",
+   "C": "Sai chữ so với giáo trình.",
+   "D": "Sai chữ so với giáo trình."
+  },
+  "meo": "Hiện thực khách quan."
+ },
+ "nh-187": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "mọi quan niệm về tôn giáo, các tổ chức, thiết chế tôn giáo đều được sinh ra từ những hoạt động sản xuất, từ những điều kiện sống nhất định trong xã hội",
+  "giai_thich": "Tồn tại xã hội quyết định ý thức xã hội. Tôn giáo là ý thức nên cơ sở của nó nằm ở tồn tại xã hội.",
+  "sai": {
+   "A": "Nhận thức là một nguồn gốc, không phải cơ sở sâu nhất.",
+   "B": "Niềm tin là biểu hiện của tôn giáo.",
+   "C": "Tưởng tượng là cách phản ánh."
+  },
+  "meo": "Cơ sở của ý thức là tồn tại xã hội."
+ },
+ "nh-195": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "các tôn giáo mang thế giới quan duy tâm, có sự khác biệt với thế giới quan duy vật biện chứng, khoa học của chủ nghĩa Mác - Lênin",
+  "giai_thich": "Khác về cách nhìn thế giới thì cũng khác về cách nhìn con người và cách tìm hạnh phúc.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Khác cách nhìn nên khác đường đi.",
+  "ghi_chu": "Giáo trình chỉ nói thẳng sự khác nhau về thế giới quan."
+ },
+ "nh-196": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "các tôn giáo mang thế giới quan duy tâm, có sự khác biệt với thế giới quan duy vật biện chứng, khoa học của chủ nghĩa Mác - Lênin",
+  "giai_thich": "Một bên duy vật, một bên duy tâm, nên về thế giới quan là đối lập.",
+  "sai": {
+   "B": "Trái với quan điểm trên."
+  },
+  "meo": "Duy vật và duy tâm đối lập nhau.",
+  "ghi_chu": "Giáo trình dùng chữ “khác biệt”, không dùng “đối lập”, và nhấn mạnh người cộng sản luôn tôn trọng tự do tín ngưỡng."
+ },
+ "9h-18": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "sản xuất vật chất và các quan hệ kinh tế, xét đến cùng là nhân tố quyết định sự tồn tại và phát triển của các hình thái ý thức xã hội, trong đó có tôn giáo",
+  "giai_thich": "Đề chép câu này. “Xét đến cùng” thì luôn quay về sản xuất vật chất và kinh tế.",
+  "sai": {
+   "A": "Lẫn cả chính trị, không đúng chữ của giáo trình.",
+   "B": "Nhận thức chỉ là một nguồn gốc.",
+   "C": "Văn hóa cũng do kinh tế quyết định."
+  },
+  "meo": "Xét đến cùng là kinh tế."
+ },
+ "7h-18": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Có nhiều loại hình tín ngưỡng khác nhau như: tín ngưỡng Thờ cúng tổ tiên; tín ngưỡng Thờ anh hùng dân tộc; tín ngưỡng Thờ Mẫu",
+  "giai_thich": "Giáo trình kể tên thờ Mẫu trong danh sách các loại hình tín ngưỡng.",
+  "sai": {
+   "A": "Mê tín là niềm tin mù quáng, không có cơ sở.",
+   "C": "Mê tín dị đoan gây hại cho người và xã hội.",
+   "D": "Thờ Mẫu không có giáo hội, giáo luật như một tôn giáo."
+  },
+  "meo": "Tổ tiên, anh hùng, Mẫu là tín ngưỡng."
+ },
+ "9h-23": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Tôn giáo và tín ngưỡng không đồng nhất, nhưng có giao thoa nhất định",
+  "giai_thich": "Tôn giáo nào cũng có niềm tin, tức là có tín ngưỡng. Nhưng nhiều tín ngưỡng như thờ cúng tổ tiên không phải tôn giáo, nên tín ngưỡng rộng hơn.",
+  "sai": {
+   "A": "Giáo trình nói rõ là không đồng nhất.",
+   "C": "Ngược lại, tôn giáo mới hẹp hơn.",
+   "D": "Hai cái giao thoa nhau, không đối lập."
+  },
+  "meo": "Tôn giáo nào cũng là tín ngưỡng, không có chiều ngược lại.",
+  "ghi_chu": "Giáo trình chỉ nói hai khái niệm giao thoa, không nói cái nào rộng hơn."
+ },
+ "9h-31": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "có niềm tin sâu sắc vào đấng siêu nhiên, đấng tối cao, thần linh để tôn thờ (niềm tin tôn giáo)",
+  "giai_thich": "Cốt lõi của tín ngưỡng, tôn giáo là niềm tin tâm linh. Nghi thức, nơi thờ, tín đồ đều có vì niềm tin đó.",
+  "sai": {
+   "A": "Nghi thức là cách thể hiện niềm tin.",
+   "B": "Cơ sở thờ tự là nơi thể hiện niềm tin.",
+   "C": "Tín đồ là người mang niềm tin."
+  },
+  "meo": "Không có niềm tin thì không có gì cả.",
+  "ghi_chu": "Giáo trình không dùng chữ “hạt nhân”; phương án gần nhất với “niềm tin” được chọn."
+ },
+ "tk-603": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Tín ngưỡng là hệ thống những niềm tin, sự ngưỡng mộ, cũng như cách thức thể hiện niềm tin của con người trước các sự vật, hiện tượng, lực lượng có tính thần thánh, linh thiêng để cầu mong sự che chở, giúp đỡ",
+  "giai_thich": "Bốn phương án chỉ khác đoạn giữa. Đoạn đúng là “trước các sự vật, hiện tượng, lực lượng có tính thần thánh, linh thiêng”.",
+  "sai": {
+   "B": "Giáo lý, giáo luật là của tôn giáo.",
+   "C": "Giáo hội, chức sắc là của tôn giáo.",
+   "D": "Đã có phương án đúng."
+  },
+  "meo": "Có giáo luật, giáo hội là tôn giáo, không phải tín ngưỡng."
+ },
+ "tk-604": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Mê tín là niềm tin mê muội, viển vông, không dựa trên một cơ sở khoa học nào",
+  "giai_thich": "Đây là câu định nghĩa, phương án đúng chép nguyên văn.",
+  "sai": {
+   "A": "Ghép sai: giáo trình nói thiếu mối liên hệ cụ thể khi bàn về quan hệ nhân quả.",
+   "C": "Bị cắt mất vế “nhưng thực tế không có mối liên hệ cụ thể”, thành ra không còn là mê tín.",
+   "D": "Có phương án bị cắt ý nên không gộp được."
+  },
+  "meo": "Mê tín: tin mà không có cơ sở khoa học.",
+  "ghi_chu": "File tham khảo gốc khoanh “tất cả đều đúng”."
+ },
+ "tk-605": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Dị đoan là sự suy đoán, hành động một cách tùy tiện, sai lệch những điều bình thường, chuẩn mực trong cuộc sống",
+  "giai_thich": "Mê tín là tin, dị đoan là suy đoán và làm. Từ khóa của dị đoan là “tùy tiện, sai lệch”.",
+  "sai": {
+   "A": "Đây là phần mê tín dị đoan.",
+   "B": "Đây là mê tín.",
+   "D": "Đã có phương án đúng."
+  },
+  "meo": "Mê tín là tin sai, dị đoan là đoán sai, làm sai."
+ },
+ "tk-606": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Mê tín dị đoan là niềm tin của con người vào các lực lượng siêu nhiên, thần thánh đến mức độ mê muội, cuồng tín, dẫn đến những hành vi cực đoan, sai lệch quá",
+  "giai_thich": "Dấu hiệu là có hành vi cực đoan và gây hại. Chỉ tin thôi thì chưa phải mê tín dị đoan.",
+  "sai": {
+   "B": "Đây là định nghĩa tín ngưỡng.",
+   "C": "Đây là phần giải thích về mê tín.",
+   "D": "Đã có phương án đúng."
+  },
+  "meo": "Có “gây tổn hại” là mê tín dị đoan."
+ },
+ "tk-609": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "có niềm tin sâu sắc vào đấng siêu nhiên, đấng tối cao, thần linh để tôn thờ (niềm tin tôn giáo); có hệ thống giáo thuyết (giáo lý, giáo luật, lễ nghi)",
+  "giai_thich": "Giáo trình kể năm tiêu chí: niềm tin, giáo thuyết, cơ sở thờ tự, tổ chức nhân sự, tín đồ. Phương án đúng có đủ năm và không thừa.",
+  "sai": {
+   "B": "Thừa “mối liên hệ với các tôn giáo khác”.",
+   "C": "Thừa một ý, vì tự nguyện tin theo là phần giải thích về tín đồ.",
+   "D": "Thừa một ý, vì người hoạt động tôn giáo nằm trong tổ chức nhân sự."
+  },
+  "meo": "Tin, dạy, nơi thờ, tổ chức, tín đồ.",
+  "ghi_chu": "File tham khảo gốc khoanh phương án có thêm “mối liên hệ với các tôn giáo khác”, ý này không có trong giáo trình."
+ },
+ "tk-607": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "115",
+  "bai": "c6-b3",
+  "trich": "Nguồn gốc tự nhiên, kinh tế - xã hội",
+  "giai_thich": "Giáo trình nêu ba nguồn gốc: tự nhiên, kinh tế - xã hội; nhận thức; tâm lý.",
+  "sai": {
+   "A": "Đúng nhưng chỉ là một nguồn gốc.",
+   "B": "Đúng nhưng chỉ là một nguồn gốc.",
+   "C": "Đúng nhưng chỉ là một nguồn gốc."
+  },
+  "meo": "Xã hội, nhận thức, tâm lý."
+ },
+ "nh-094": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "115",
+  "bai": "c6-b3",
+  "trich": "Khi xã hội xuất hiện các giai cấp đối kháng, có áp bức bất công, do không giải thích được nguồn gốc của sự phân hoá giai cấp và áp bức bóc lột bất công",
+  "giai_thich": "Ba phương án đầu ứng với ba nguồn gốc: nhận thức, xã hội, tâm lý.",
+  "sai": {
+   "A": "Đúng nhưng chỉ là nguồn gốc nhận thức.",
+   "B": "Đúng nhưng chỉ là nguồn gốc xã hội.",
+   "C": "Đúng nhưng chỉ là nguồn gốc tâm lý."
+  },
+  "meo": "Ba nguồn gốc cùng đúng."
+ },
+ "nh-189": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "115",
+  "bai": "c6-b3",
+  "trich": "do lực lượng sản xuất chưa phát triển, trước thiên nhiên hùng vĩ tác động và chi phối khiến cho con người cảm thấy yếu đuối và bất lực",
+  "giai_thich": "Nguồn gốc này gồm cả trình độ sản xuất thấp, áp bức bất công và sự bất lực của con người. Ba phương án đầu đều thuộc về nó.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Sản xuất thấp, bị áp bức, thấy bất lực."
+ },
+ "tk-601": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "115",
+  "bai": "c6-b3",
+  "trich": "Thực chất nguồn gốc nhận thức của tôn giáo chính là sự tuyệt đối hoá, sự cường điệu mặt chủ thể của nhận thức con người, biến cái nội dung khách quan thành cái siêu nhiên, thần thánh",
+  "giai_thich": "Phương án đúng chép nguyên câu. Từ khóa là “mặt chủ thể của nhận thức”.",
+  "sai": {
+   "A": "Không phải cường điệu hiện tượng tự nhiên.",
+   "B": "Không phải cường điệu hiện tượng xã hội.",
+   "D": "Không liên quan tới chức sắc."
+  },
+  "meo": "Cường điệu mặt chủ thể của nhận thức."
+ },
+ "tk-608": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "116",
+  "bai": "c6-b4",
+  "trich": "Tính chất chính trị của tôn giáo chỉ xuất hiện khi xã hội đã phân chia giai cấp",
+  "giai_thich": "Giáo trình nêu ba tính chất: lịch sử, quần chúng, chính trị. Ba phương án còn lại đều thay sai tính thứ ba.",
+  "sai": {
+   "B": "“Tính nhân dân” không phải tính chất giáo trình nêu.",
+   "C": "“Nhân văn” chỉ được nhắc khi giải thích tính quần chúng.",
+   "D": "“Nhân đạo” cũng vậy."
+  },
+  "meo": "Lịch sử, quần chúng, chính trị."
+ },
+ "nh-190": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "115",
+  "bai": "c6-b4",
+  "trich": "Tôn giáo là một hiện tượng xã hội có tính lịch sử, nghĩa là nó có sự hình thành, tồn tại và phát triển và có khả năng biến đổi trong những giai đoạn lịch sử nhất định",
+  "giai_thich": "“Phạm trù lịch sử” nghĩa là có lúc sinh ra, có lúc biến đổi và có lúc mất đi.",
+  "sai": {
+   "A": "Đúng nhưng không giải thích được chữ “lịch sử”.",
+   "B": "Nói về nguồn gốc.",
+   "D": "Cho rằng tôn giáo tồn tại mãi, trái với tính lịch sử."
+  },
+  "meo": "Lịch sử = có sinh, có đổi."
+ },
+ "tk-610": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "116",
+  "bai": "c6-b4",
+  "trich": "chính các điều kiện kinh tế – xã hội, lịch sử cụ thể đã làm cho các tôn giáo bị phân liệt, chia tách thành nhiều tôn giáo, hệ phái khác nhau",
+  "giai_thich": "Bốn phương án chỉ khác chữ cuối. Chữ đúng là “lịch sử”, vì đoạn này nói về tính lịch sử.",
+  "sai": {
+   "A": "“Chính trị” không phải chữ trong câu.",
+   "B": "“Văn hóa” không phải chữ trong câu.",
+   "D": "“Khoa học” không phải chữ trong câu."
+  },
+  "meo": "Tính lịch sử thì điều kiện lịch sử."
+ },
+ "tk-611": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "116",
+  "bai": "c6-b4",
+  "trich": "khi khoa học và giáo dục giúp cho đại đa số quần chúng nhân dân nhận thức được bản chất các hiện tượng tự nhiên và xã hội thì tôn giáo sẽ dần dần mất đi vị trí của nó trong đời sống xã hội",
+  "giai_thich": "Phải hiểu cả tự nhiên lẫn xã hội, và hiểu “bản chất” chứ không chỉ quy luật.",
+  "sai": {
+   "A": "Thiếu phần xã hội.",
+   "B": "Thiếu phần tự nhiên.",
+   "C": "Giáo trình không nói hiểu bản chất tín ngưỡng tôn giáo."
+  },
+  "meo": "Hiểu bản chất cả tự nhiên và xã hội."
+ },
+ "9h-26": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "116",
+  "bai": "c6-b4",
+  "trich": "Tính chất chính trị của tôn giáo chỉ xuất hiện khi xã hội đã phân chia giai cấp, có sự khác biệt, sự đối kháng về lợi ích giai cấp",
+  "giai_thich": "Khi có giai cấp đối kháng thì tôn giáo bị cuốn vào cuộc đấu tranh đó và mang tính chính trị.",
+  "sai": {
+   "B": "Chưa có nhà nước tức là chưa có giai cấp.",
+   "C": "Giai cấp có từ lâu trước khi có công nhân.",
+   "D": "Không đối kháng thì tôn giáo không mang tính chính trị."
+  },
+  "meo": "Có giai cấp thì có chính trị."
+ },
+ "tk-612": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "116",
+  "bai": "c6-b4",
+  "trich": "Tính chất chính trị của tôn giáo chỉ xuất hiện khi xã hội đã phân chia giai cấp, có sự khác biệt, sự đối kháng về lợi ích giai cấp",
+  "giai_thich": "Bốn phương án giống nhau đoạn đầu. Đoạn sau đúng nói về sự khác biệt, sự đối kháng về lợi ích giai cấp.",
+  "sai": {
+   "A": "Giàu nghèo không phải chữ của giáo trình.",
+   "B": "Sắc tộc không phải lý do được nêu.",
+   "C": "Văn hóa không phải lý do được nêu."
+  },
+  "meo": "Đối kháng lợi ích giai cấp."
+ },
+ "nh-191": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "116",
+  "bai": "c6-b4",
+  "trich": "khi các giai cấp bóc lột, thống trị sử dụng tôn giáo để phục vụ cho lợi ích giai cấp mình, chống lại các giai cấp lao động và tiến bộ xã hội, tôn giáo mang tính chính trị tiêu cực, phản tiến bộ",
+  "giai_thich": "Tôn giáo mang tính chính trị khi bị dùng làm công cụ cho giai cấp thống trị.",
+  "sai": {
+   "A": "Phản ánh nguyện vọng của dân thuộc tính quần chúng.",
+   "B": "Chiến tranh tôn giáo là biểu hiện, tính chính trị có từ trước đó.",
+   "D": "Có phương án không đúng nên không gộp được."
+  },
+  "meo": "Bị giai cấp thống trị sử dụng."
+ },
+ "7h-10": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "117",
+  "bai": "c6-b4",
+  "trich": "Trong xã hội công xã nguyên thuỷ, tín ngưỡng, tôn giáo chỉ biểu hiện thuần tuý về tư tưởng",
+  "giai_thich": "Khi chưa có giai cấp thì tôn giáo chưa dính tới chính trị.",
+  "sai": {
+   "B": "Giáo trình không nêu xã hội này.",
+   "C": "Đã có giai cấp nên có mặt chính trị.",
+   "D": "Đã có giai cấp nên có mặt chính trị."
+  },
+  "meo": "Chưa giai cấp thì thuần tư tưởng."
+ },
+ "tk-614": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "117",
+  "bai": "c6-b4",
+  "trich": "Trong xã hội công xã nguyên thuỷ, tín ngưỡng, tôn giáo chỉ biểu hiện thuần tuý về tư tưởng",
+  "giai_thich": "Lúc này chưa có giai cấp nên chưa có mặt chính trị.",
+  "sai": {
+   "A": "Mặt chính trị chỉ có khi xã hội có giai cấp.",
+   "B": "Văn hóa không phải chữ của câu này.",
+   "D": "Chỉ có một mặt là tư tưởng."
+  },
+  "meo": "Nguyên thủy = tư tưởng."
+ },
+ "9h-08": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "117",
+  "bai": "c6-b4",
+  "trich": "Mặt chính trị phản ánh mối quan hệ giữa tiến bộ với phản tiến bộ, phản ánh mâu thuẫn đối kháng về lợi ích kinh tế, chính trị giữa các giai cấp",
+  "giai_thich": "Tiến bộ đối đầu phản tiến bộ là chuyện chính trị, có đối kháng.",
+  "sai": {
+   "A": "Niềm tin thuộc mặt tư tưởng.",
+   "B": "Mặt tư tưởng chỉ là khác nhau về niềm tin, không đối kháng.",
+   "D": "Quyền lợi không phải tên một mặt trong giáo trình."
+  },
+  "meo": "Chính trị thì đối kháng, tư tưởng thì không."
+ },
+ "tk-615": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "117",
+  "bai": "c6-b4",
+  "trich": "Phân biệt hai mặt chính trị và tư tưởng trong giải quyết vấn đề tôn giáo thực chất là phân biệt tính chất khác nhau của hai loại mâu thuẫn luôn tồn tại trong bản thân tôn giáo và trong vấn đề tôn giáo",
+  "giai_thich": "Bốn phương án chỉ khác một chữ. Chữ đúng là “tính chất”: một bên đối kháng, một bên không.",
+  "sai": {
+   "B": "“Đặc điểm” không phải chữ của giáo trình.",
+   "C": "“Tư tưởng” không phải chữ của giáo trình.",
+   "D": "“Bản chất” không phải chữ của giáo trình."
+  },
+  "meo": "Hai mâu thuẫn, khác tính chất."
+ },
+ "nh-193": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "116",
+  "bai": "c6-b4",
+  "trich": "Tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân",
+  "giai_thich": "Đây là tên nguyên tắc thứ nhất, hai chỗ trống cùng một từ.",
+  "sai": {
+   "A": "Sai chữ so với tên nguyên tắc.",
+   "C": "Thừa chữ.",
+   "D": "Thừa chữ."
+  },
+  "meo": "Tự do tín ngưỡng và không tín ngưỡng."
+ },
+ "9h-04": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "117",
+  "bai": "c6-b4",
+  "trich": "Nguyên tắc này để khẳng định chủ nghĩa Mác - Lênin chỉ hướng vào giải quyết những ảnh hưởng tiêu cực của tôn giáo đối với quần chúng nhân dân",
+  "giai_thich": "Câu này nói tiếp rằng không can thiệp vào công việc nội bộ của các tôn giáo. Nó nằm ở nguyên tắc khắc phục dần ảnh hưởng tiêu cực.",
+  "sai": {
+   "B": "Nguyên tắc này để tránh khuynh hướng cực đoan.",
+   "C": "Nguyên tắc này nhắc phải xét từng tôn giáo, từng thời kỳ.",
+   "D": "Dễ nhầm nhất: nguyên tắc này nói không can thiệp vào quyền lựa chọn của người dân, không phải nội bộ tôn giáo."
+  },
+  "meo": "Không can thiệp nội bộ: nguyên tắc khắc phục tiêu cực."
+ },
+ "tk-613": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "117",
+  "bai": "c6-b4",
+  "trich": "Điều cần thiết trước hết là phải xác lập được một thế giới hiện thực không có áp bức, bất công, nghèo đói và thất học… cũng như những tệ nạn nảy sinh trong xã hội",
+  "giai_thich": "Bốn phương án giống nhau đoạn đầu. Đoạn cuối đúng là “tệ nạn nảy sinh trong xã hội”.",
+  "sai": {
+   "B": "Đoạn cuối lấy từ câu khác.",
+   "C": "Đoạn cuối không có trong câu này.",
+   "D": "Đoạn cuối thuộc nguyên tắc tự do tín ngưỡng."
+  },
+  "meo": "Hết áp bức, nghèo, dốt, tệ nạn."
+ },
+ "tk-616": {
+  "chuong": 6,
+  "muc": "2.1.2",
+  "ten_muc": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "118",
+  "bai": "c6-b4",
+  "trich": "Tôn giáo không phải là một hiện tượng xã hội bất biến, ngược lại, nó luôn luôn vận động và biến đổi không ngừng tuỳ thuộc vào những điều kiện kinh tế - xã hội - lịch sử cụ thể",
+  "giai_thich": "Đoạn này nêu cả ba lý do, mỗi phương án đầu là một lý do.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Tôn giáo đổi, vai trò đổi, thái độ đổi."
+ },
+ "9h-02": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "115",
+  "bai": "c6-b3",
+  "trich": "những điều mà khoa học chưa giải thích được, thì điều đó thường được giải thích thông qua lăng kính các tôn giáo",
+  "giai_thich": "Đề hỏi ý sai. Tôn giáo giải thích thế giới bằng cái siêu nhiên, không phải bằng khoa học.",
+  "sai": {
+   "A": "Đúng, tôn giáo đáp ứng nhu cầu tinh thần.",
+   "C": "Đúng, người ta tìm tới tôn giáo khi hụt hẫng.",
+   "D": "Đúng, tôn giáo an ủi lúc khó khăn."
+  },
+  "meo": "Tôn giáo mà “một cách khoa học” là sai."
+ },
+ "tk-602": {
+  "chuong": 6,
+  "muc": "2.2",
+  "ten_muc": "Tôn giáo ở Việt Nam và chính sách tôn giáo của Đảng, Nhà nước ta hiện nay",
+  "trang": "119",
+  "bai": "c6-b5",
+  "trich": "Về mặt tôn giáo, chức năng của họ là truyền bá, thực hành giáo lý, giáo luật, lễ nghi, quản lý tổ chức của tôn giáo, duy trì, củng cố, phát triển tôn giáo, chuyên chăm lo đến đời sống tâm linh của tín đồ",
+  "giai_thich": "Một câu của giáo trình chứa đủ ba phương án đầu nên chọn phương án gộp.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Truyền bá, quản lý, chăm lo.",
+  "ghi_chu": "File tham khảo gốc chỉ khoanh ý quản lý tổ chức, nhưng giáo trình nêu đủ cả ba."
+ },
+ "7h-37": {
+  "chuong": 6,
+  "muc": "2.2",
+  "ten_muc": "Tôn giáo ở Việt Nam và chính sách tôn giáo của Đảng, Nhà nước ta hiện nay",
+  "trang": "120",
+  "bai": "c6-b5",
+  "trich": "Nội dung cốt lõi của công tác tôn giáo là công tác vận động quần chúng",
+  "giai_thich": "Tín đồ là nhân dân, nên làm công tác tôn giáo trước hết là gần dân, vận động dân.",
+  "sai": {
+   "B": "Thiện nguyện là hoạt động của các tổ chức.",
+   "C": "Lễ nghi là việc nội bộ tôn giáo.",
+   "D": "Không phải nội dung công tác tôn giáo."
+  },
+  "meo": "Cốt lõi là vận động quần chúng."
+ },
+ "9h-06": {
+  "chuong": 6,
+  "muc": "2.2",
+  "ten_muc": "Tôn giáo ở Việt Nam và chính sách tôn giáo của Đảng, Nhà nước ta hiện nay",
+  "trang": "120",
+  "bai": "c6-b5",
+  "trich": "Nội dung cốt lõi của công tác tôn giáo là công tác vận động quần chúng",
+  "giai_thich": "Đề đổi chữ “cốt lõi” thành “thực chất” nhưng hỏi cùng một ý.",
+  "sai": {
+   "A": "Đoàn kết dân tộc là chính sách lớn, là mục đích.",
+   "C": "Chống lợi dụng là một phần việc.",
+   "D": "Vận động cả quần chúng, không chỉ tuyên truyền giáo dân."
+  },
+  "meo": "Thực chất cũng là vận động quần chúng."
+ }
+}
