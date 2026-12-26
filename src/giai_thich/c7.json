@@ -1,0 +1,611 @@
+{
+ "7h-12": {
+  "chuong": 7,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm gia đình",
+  "trang": "128",
+  "bai": "c7-b1",
+  "trich": "Quan hệ hôn nhân là cơ sở, nền tảng hình thành nên các mối quan hệ khác trong gia đình",
+  "giai_thich": "Có vợ chồng rồi mới có con cái, anh em, ông bà. Vì vậy các quan hệ khác nảy sinh từ quan hệ hôn nhân.",
+  "sai": {
+   "B": "Nuôi dưỡng nảy sinh sau khi đã có gia đình.",
+   "C": "Quan hệ cha mẹ, con cái thuộc quan hệ huyết thống, có sau hôn nhân.",
+   "D": "Huyết thống “nảy sinh từ quan hệ hôn nhân” (tr. 128)."
+  },
+  "meo": "Cưới trước, con sau."
+ },
+ "tk-728": {
+  "chuong": 7,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm gia đình",
+  "trang": "128",
+  "bai": "c7-b1",
+  "trich": "Đây là mối quan hệ tự nhiên, là yếu tố mạnh mẽ nhất gắn kết các thành viên trong gia đình với nhau",
+  "giai_thich": "Câu này nói ngay sau định nghĩa quan hệ huyết thống. Cùng dòng máu là gắn kết tự nhiên.",
+  "sai": {
+   "A": "Hôn nhân là nền tảng và cơ sở pháp lý.",
+   "C": "Dòng tộc không phải quan hệ cơ bản được nêu.",
+   "D": "Nuôi dưỡng là trách nhiệm và quyền lợi."
+  },
+  "meo": "Hôn nhân là nền tảng, huyết thống là tự nhiên."
+ },
+ "nh-197": {
+  "chuong": 7,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm gia đình",
+  "trang": "128",
+  "bai": "c7-b1",
+  "trich": "Cơ sở hình thành gia đình là hai mối quan hệ cơ bản, quan hệ hôn nhân (vợ và chồng) và quan hệ huyết thống (cha mẹ và con cái…)",
+  "giai_thich": "Giáo trình nói rõ là hai mối quan hệ cơ bản, nên phải chọn đủ hai.",
+  "sai": {
+   "A": "Thiếu quan hệ huyết thống.",
+   "C": "Không phải quan hệ giáo trình nêu.",
+   "D": "Là quan hệ tất yếu nảy sinh, không phải cơ bản nhất."
+  },
+  "meo": "Hai quan hệ cơ bản: hôn nhân, huyết thống."
+ },
+ "tk-729": {
+  "chuong": 7,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm gia đình",
+  "trang": "129",
+  "bai": "c7-b1",
+  "trich": "được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở hôn nhân, quan hệ huyết thống và quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình",
+  "giai_thich": "Định nghĩa kể ba quan hệ và các quy định đi kèm. Ba phương án đầu gộp lại đúng bằng định nghĩa.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Hôn nhân, huyết thống, nuôi dưỡng."
+ },
+ "7h-20": {
+  "chuong": 7,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm gia đình",
+  "trang": "129",
+  "bai": "c7-b1",
+  "trich": "Các quan hệ này có mối liên hệ chặt chẽ với nhau và biến đổi, phát triển phụ thuộc vào trình độ phát triển kinh tế và thể chế chính trị-xã hội",
+  "giai_thich": "Giáo trình nêu đúng hai yếu tố: kinh tế và thể chế chính trị - xã hội.",
+  "sai": {
+   "B": "Nói về quy luật kinh tế chung.",
+   "C": "Thiếu yếu tố chính trị - xã hội.",
+   "D": "Thừa yếu tố văn hóa so với câu của giáo trình."
+  },
+  "meo": "Kinh tế và thể chế."
+ },
+ "7h-17": {
+  "chuong": 7,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm gia đình",
+  "trang": "129",
+  "bai": "c7-b1",
+  "trich": "Dù hình thành từ hình thức nào, trong gia đình tất yếu nảy sinh quan hệ nuôi dưỡng",
+  "giai_thich": "Theo Ph.Ăngghen, thứ tự các hình thức gia đình là huyết tộc, Punaluan, cặp đôi, một vợ một chồng. Sớm nhất là gia đình huyết tộc.",
+  "sai": {
+   "A": "Một vợ một chồng xuất hiện khi có chế độ tư hữu, muộn nhất.",
+   "B": "Gia đình gia trưởng xuất hiện khi đàn ông nắm của cải.",
+   "C": "Punaluan là hình thức thứ hai."
+  },
+  "meo": "Huyết tộc, Punaluan, cặp đôi, một vợ một chồng.",
+  "ghi_chu": "Giáo trình không trình bày các hình thức gia đình trong lịch sử. Kiến thức này thuộc tác phẩm “Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước”.",
+  "truc_tiep": false
+ },
+ "7h-38": {
+  "chuong": 7,
+  "muc": "1.2",
+  "ten_muc": "Vị trí của gia đình trong xã hội",
+  "trang": "129",
+  "bai": "c7-b1",
+  "trich": "“… nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội chính là gia đình”",
+  "giai_thich": "Giáo trình dẫn câu này là lời của Chủ tịch Hồ Chí Minh, để nói gia đình là tế bào của xã hội.",
+  "sai": {
+   "A": "Không phải lời của Lênin.",
+   "B": "Ăngghen có câu về hai loại sản xuất.",
+   "C": "Không phải lời của Mác."
+  },
+  "meo": "“Hạt nhân của xã hội” là lời Bác."
+ },
+ "tk-722": {
+  "chuong": 7,
+  "muc": "1.2",
+  "ten_muc": "Vị trí của gia đình trong xã hội",
+  "trang": "131",
+  "bai": "c7-b1",
+  "trich": "Chủ tịch Hồ Chí Minh khẳng định: “Nếu không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa”",
+  "giai_thich": "Phụ nữ là một nửa xã hội, nên bỏ quên phụ nữ thì chỉ xây được một nửa.",
+  "sai": {
+   "A": "Không phải lời của Ăngghen.",
+   "B": "Không phải lời của Mác.",
+   "C": "Không phải lời của Lênin."
+  },
+  "meo": "“Chỉ một nửa” là lời Bác."
+ },
+ "tk-732": {
+  "chuong": 7,
+  "muc": "1.2",
+  "ten_muc": "Vị trí của gia đình trong xã hội",
+  "trang": "131",
+  "bai": "c7-b1",
+  "trich": "Trong xã hội phong kiến, để củng cố, duy trì chế độ bóc lột, với quan hệ gia trưởng, độc đoán, chuyên quyền đã có những quy định rất khắt khe đối với phụ nữ",
+  "giai_thich": "Gia trưởng, độc đoán, buộc phụ nữ phải theo cha, theo chồng là nét của xã hội phong kiến.",
+  "sai": {
+   "A": "Giáo trình không nhắc xã hội này ở câu đó.",
+   "C": "Giáo trình không nhắc xã hội này ở câu đó.",
+   "D": "Xã hội xã hội chủ nghĩa chủ trương giải phóng phụ nữ."
+  },
+  "meo": "Gia trưởng là phong kiến."
+ },
+ "tk-737": {
+  "chuong": 7,
+  "muc": "1.2",
+  "ten_muc": "Vị trí của gia đình trong xã hội",
+  "trang": "129",
+  "bai": "c7-b1",
+  "trich": "Gia đình là tế bào của xã hội",
+  "giai_thich": "Giáo trình nêu ba vị trí: tế bào của xã hội, tổ ấm của mỗi thành viên, cầu nối giữa cá nhân với xã hội.",
+  "sai": {
+   "A": "Đúng nhưng chỉ là một vị trí.",
+   "B": "Đúng nhưng chỉ là một vị trí.",
+   "D": "Đúng nhưng chỉ là một vị trí."
+  },
+  "meo": "Tế bào, tổ ấm, cầu nối."
+ },
+ "7h-14": {
+  "chuong": 7,
+  "muc": "1.3",
+  "ten_muc": "Chức năng cơ bản của gia đình",
+  "trang": "131",
+  "bai": "c7-b2",
+  "trich": "thực hiện chức năng này quyết định đến mật độ dân cư và nguồn lực lao động của một quốc gia và quốc tế",
+  "giai_thich": "Sinh nhiều hay ít quyết định dân đông hay thưa. Đó là chức năng tái sản xuất ra con người.",
+  "sai": {
+   "B": "Chức năng này nói về tình cảm.",
+   "C": "Giáo dục ảnh hưởng tới nhân cách.",
+   "D": "Tổ chức đời sống nói về kinh tế, tiêu dùng."
+  },
+  "meo": "Dân đông hay thưa do sinh đẻ."
+ },
+ "nh-199": {
+  "chuong": 7,
+  "muc": "1.3",
+  "ten_muc": "Chức năng cơ bản của gia đình",
+  "trang": "131",
+  "bai": "c7-b2",
+  "trich": "Đây là chức năng đặc thù của gia đình, không một cộng đồng nào có thể thay thế",
+  "giai_thich": "“Đặc thù” chính là “riêng có”. Câu này viết về chức năng tái sản xuất ra con người.",
+  "sai": {
+   "B": "Nơi khác cũng có thể tổ chức đời sống.",
+   "C": "Nhà trường, đoàn thể cũng giáo dục.",
+   "D": "Là chức năng thường xuyên, không được gọi là đặc thù."
+  },
+  "meo": "Đặc thù: sinh ra con người."
+ },
+ "tk-718": {
+  "chuong": 7,
+  "muc": "1.3",
+  "ten_muc": "Chức năng cơ bản của gia đình",
+  "trang": "131",
+  "bai": "c7-b2",
+  "trich": "Trình độ phát triển kinh tế, văn hóa, xã hội ảnh hưởng đến chất lượng nguồn lực lao động mà gia đình cung cấp",
+  "giai_thich": "Đề chép nguyên câu, cần nhớ bộ ba kinh tế, văn hóa, xã hội.",
+  "sai": {
+   "B": "“Nghệ thuật” không có trong câu.",
+   "C": "“Chính trị” không có trong câu.",
+   "D": "Hai phương án kia sai chữ nên không gộp được."
+  },
+  "meo": "Kinh tế, văn hóa, xã hội."
+ },
+ "9h-12": {
+  "chuong": 7,
+  "muc": "1.3",
+  "ten_muc": "Chức năng cơ bản của gia đình",
+  "trang": "133",
+  "bai": "c7-b2",
+  "trich": "Với chức năng văn hóa, gia đình là nơi lưu giữ truyền thống văn hóa của dân tộc cũng như tộc người",
+  "giai_thich": "Phong tục, nếp sống được giữ trong từng nhà, nên đó là chức năng văn hóa.",
+  "sai": {
+   "A": "Tái sản xuất là sinh con.",
+   "C": "Nuôi dưỡng là chăm sóc, dạy dỗ con cái.",
+   "D": "Chức năng chính trị là thực hiện chính sách, pháp luật."
+  },
+  "meo": "Giữ văn hóa là chức năng văn hóa."
+ },
+ "tk-739": {
+  "chuong": 7,
+  "muc": "1.3",
+  "ten_muc": "Chức năng cơ bản của gia đình",
+  "trang": "133",
+  "bai": "c7-b2",
+  "trich": "Ngoài những chức năng trên, gia đình còn có chức năng văn hóa, chức năng chính trị",
+  "giai_thich": "Bốn chức năng cơ bản: tái sản xuất ra con người; nuôi dưỡng, giáo dục; kinh tế và tổ chức tiêu dùng; thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm. Văn hóa, chính trị là phần thêm.",
+  "sai": {
+   "A": "Thừa một chức năng.",
+   "B": "Thiếu hai chức năng.",
+   "C": "Thiếu một chức năng."
+  },
+  "meo": "Sinh, dưỡng, kinh tế, tình cảm."
+ },
+ "tk-733": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "136",
+  "bai": "c7-b3",
+  "trich": "Hôn nhân một vợ một chồng đã xuất hiện từ sớm trong lịch sử xã hội loài người, khi có sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy",
+  "giai_thich": "Chế độ tư hữu đầu tiên sau thời công hữu nguyên thủy là chế độ chiếm hữu nô lệ.",
+  "sai": {
+   "A": "Xã hội nguyên thủy còn là công hữu.",
+   "C": "Xã hội tư bản ra đời rất muộn, không thể là lần đầu tiên.",
+   "D": "Muộn hơn nữa."
+  },
+  "meo": "Tư hữu thắng thì có một vợ một chồng.",
+  "ghi_chu": "File tham khảo gốc khoanh xã hội tư bản chủ nghĩa. Giáo trình ghi là khi tư hữu thắng công hữu nguyên thủy, tức là sớm hơn nhiều."
+ },
+ "tk-734": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "136",
+  "bai": "c7-b3",
+  "trich": "trong các xã hội trước, hôn nhân một vợ một chồng thực chất chỉ đối với người phụ nữ",
+  "giai_thich": "Người đàn ông nắm của cải nên chỉ bắt vợ chung thủy, còn mình thì không.",
+  "sai": {
+   "A": "Đàn ông không bị ràng buộc như vậy.",
+   "C": "Chỉ ràng buộc một phía.",
+   "D": "Vẫn bắt buộc đối với phụ nữ."
+  },
+  "meo": "Chỉ phụ nữ phải một chồng."
+ },
+ "nh-200": {
+  "chuong": 7,
+  "muc": "2.1",
+  "ten_muc": "Cơ sở kinh tế - xã hội",
+  "trang": "133",
+  "bai": "c7-b3",
+  "trich": "Cơ sở kinh tế - xã hội để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội là sự phát triển của lực lượng sản xuất và tương ứng trình độ của lực lượng sản xuất là quan hệ sản xuất mới, xã hội chủ nghĩa",
+  "giai_thich": "Cần cả công hữu, kinh tế phát triển, luật hôn nhân và dân trí. Ba phương án đầu đều là cơ sở xây dựng gia đình.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Sở hữu mới, kinh tế mạnh, luật và dân trí."
+ },
+ "nh-201": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "135",
+  "bai": "c7-b3",
+  "trich": "Hôn nhân tiến bộ là hôn nhân xuất phát từ tình yêu giữa nam và nữ",
+  "giai_thich": "Có tình yêu thì mới có tự nguyện. Vì vậy cơ sở chủ yếu là tình yêu chân chính.",
+  "sai": {
+   "A": "Quyền tự do là hệ quả của hôn nhân tự nguyện.",
+   "C": "Tình cảm nam nữ nói chung chưa hẳn là tình yêu.",
+   "D": "Kinh tế là điều kiện, không phải cơ sở trực tiếp."
+  },
+  "meo": "Hôn nhân tiến bộ từ tình yêu."
+ },
+ "nh-105": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "135",
+  "bai": "c7-b3",
+  "trich": "Hôn nhân xuất phát từ tình yêu tất yếu dẫn đến hôn nhân tự nguyện",
+  "giai_thich": "Tình yêu dẫn tới tự nguyện, và cũng dẫn tới một vợ một chồng vì tình yêu không chia sẻ được. Cả ba đi cùng nhau.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Yêu, tự nguyện, một vợ một chồng."
+ },
+ "tk-723": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "135",
+  "bai": "c7-b3",
+  "trich": "Ph.Ăngghen nhấn mạnh: “…nếu nghĩa vụ của vợ và chồng là phải thương yêu nhau thì nghĩa vụ của những kẻ yêu nhau há chẳng phải là kết hôn với nhau và không được kết hôn với người khác”",
+  "giai_thich": "Giáo trình ghi rõ đây là lời của Ph.Ăngghen, người viết nhiều về gia đình.",
+  "sai": {
+   "B": "Không phải lời của Mác.",
+   "C": "Không phải lời của Lênin.",
+   "D": "Chỉ một mình Ăngghen."
+  },
+  "meo": "Yêu thì cưới: Ăngghen."
+ },
+ "tk-738": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "136",
+  "bai": "c7-b3",
+  "trich": "Bản chất của tình yêu là không thể chia sẻ được, nên hôn nhân một vợ một chồng là kết quả tất yếu của hôn nhân xuất phát từ tình yêu",
+  "giai_thich": "Mục “Chế độ hôn nhân tiến bộ” có ba phần: tự nguyện; một vợ một chồng, bình đẳng; được đảm bảo về pháp lý.",
+  "sai": {
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ.",
+   "D": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Tự nguyện, bình đẳng, có pháp lý."
+ },
+ "7h-31": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "136",
+  "bai": "c7-b3",
+  "trich": "Hôn nhân được đảm bảo về pháp lý",
+  "giai_thich": "Đây là tên phần thứ ba của mục chế độ hôn nhân tiến bộ.",
+  "sai": {
+   "A": "Không phải tên phần nào trong giáo trình.",
+   "B": "Trái với hôn nhân tiến bộ.",
+   "C": "Là hình thức hôn nhân cổ xưa."
+  },
+  "meo": "Tự nguyện, bình đẳng, có pháp lý."
+ },
+ "9h-11": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "136–137",
+  "bai": "c7-b3",
+  "trich": "Quan hệ hôn nhân, gia đình thực chất không phải là vấn đề riêng tư của mỗi gia đình mà là quan hệ xã hội",
+  "giai_thich": "Yêu là chuyện riêng, nhưng cưới là bước vào quan hệ xã hội nên cần thủ tục pháp lý.",
+  "sai": {
+   "A": "Giáo trình nói rõ không phải vấn đề riêng tư.",
+   "B": "Đúng với tình yêu, chưa phải thực chất của hôn nhân.",
+   "C": "Không ai bắt buộc phải kết hôn."
+  },
+  "meo": "Yêu là riêng, cưới là xã hội."
+ },
+ "tk-730": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "137",
+  "bai": "c7-b3",
+  "trich": "Đây cũng là biện pháp ngăn chặn những cá nhân lợi dụng quyền tự do kết hôn, tự do ly hôn để thảo mãn những nhu cầu không chính đáng, để bảo vệ hạnh phúc của cá nhân và gia đình",
+  "giai_thich": "Đoạn này nêu cả ba lý do: thể hiện tôn trọng và trách nhiệm, ngăn lợi dụng, bảo vệ hạnh phúc.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Tôn trọng, ngăn chặn, bảo vệ."
+ },
+ "tk-725": {
+  "chuong": 7,
+  "muc": "2.2",
+  "ten_muc": "Cơ sở chính trị - xã hội",
+  "trang": "134",
+  "bai": "c7-b3",
+  "trich": "thể hiện rõ nét nhất ở vai trò của hệ thống pháp luật, trong đó có Luật Hôn nhân và Gia đình",
+  "giai_thich": "Luật Hôn nhân và Gia đình năm 2014 quy định nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi mới được kết hôn.",
+  "sai": {
+   "A": "Sai tuổi của nam.",
+   "B": "Sai tuổi của nam.",
+   "D": "Sai tuổi của nữ."
+  },
+  "meo": "Nam 20, nữ 18.",
+  "ghi_chu": "Giáo trình nhắc tới Luật nhưng không ghi độ tuổi, bạn nên đối chiếu với văn bản luật.",
+  "truc_tiep": false
+ },
+ "tk-717": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "139",
+  "bai": "c7-b4",
+  "trich": "mà hướng đến giáo dục kiến thức khoa học hiện đại, trang bị công cụ để con cái hòa nhập với thế giới",
+  "giai_thich": "Ngày xưa nặng về đạo đức, ứng xử. Nay thêm kiến thức khoa học hiện đại để con hòa nhập.",
+  "sai": {
+   "A": "Không phải chữ của giáo trình.",
+   "B": "Không phải chữ của giáo trình.",
+   "D": "Thu hẹp vào khoa học xã hội là sai."
+  },
+  "meo": "Khoa học hiện đại để ra thế giới."
+ },
+ "tk-719": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "141",
+  "bai": "c7-b4",
+  "trich": "Người chủ gia đình được quan niệm là người có những phẩm chất, năng lực và đóng góp vượt trội, được các thành viên trong gia đình coi trọng",
+  "giai_thich": "Ngay sau đó giáo trình nêu thêm mô hình “người kiếm ra nhiều tiền” (tr. 141). Phương án đúng có đủ cả hai ý.",
+  "sai": {
+   "B": "Thiếu phẩm chất, năng lực.",
+   "C": "Địa vị xã hội, đồng nghiệp không được nhắc tới.",
+   "D": "Địa vị xã hội không được nhắc tới."
+  },
+  "meo": "Giỏi, góp nhiều, được nhà coi trọng."
+ },
+ "tk-720": {
+  "chuong": 7,
+  "muc": "3.2",
+  "ten_muc": "Phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "143",
+  "bai": "c7-b4",
+  "trich": "gia đình ấm no, hoà thuận, tiến bộ, khoẻ mạnh và hạnh phúc; Thực hiện tốt nghĩa vụ công dân; Thực hiện kế hoạch hoá gia đình; Đoàn kết tương trợ trong cộng đồng dân cư",
+  "giai_thich": "Giáo trình liệt kê bốn tiêu chuẩn, ba phương án đầu gộp lại là đủ.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Ấm no, nghĩa vụ, kế hoạch hóa, đoàn kết."
+ },
+ "tk-724": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "138",
+  "bai": "c7-b4",
+  "trich": "thông điệp mới trong kế hoạch hóa gia đình là mỗi cặp vợ chồng nên sinh đủ hai con",
+  "giai_thich": "Dân số đang già hóa nên khuyến khích sinh đủ hai con, không còn khuyên sinh ít.",
+  "sai": {
+   "A": "Không phải thông điệp hiện nay.",
+   "C": "Vượt mức khuyến khích.",
+   "D": "Giáo trình nêu con số cụ thể."
+  },
+  "meo": "Sinh đủ hai con."
+ },
+ "9h-37": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "138",
+  "bai": "c7-b4",
+  "trich": "thông điệp mới trong kế hoạch hóa gia đình là mỗi cặp vợ chồng nên sinh đủ hai con",
+  "giai_thich": "Dân số già đi thì thiếu người lao động, nên thông điệp chuyển sang “sinh đủ hai con”.",
+  "sai": {
+   "A": "Không phải thông điệp được nêu.",
+   "B": "Trái với thông điệp mới.",
+   "D": "Trái với thông điệp mới."
+  },
+  "meo": "Đủ hai con."
+ },
+ "tk-726": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "140",
+  "bai": "c7-b4",
+  "trich": "nhu cầu thỏa mãn tâm lý - tình cảm đang tăng lên, do gia đình có xu hướng chuyển đổi từ chủ yếu là đơn vị kinh tế sang chủ yếu là đơn vị tình cảm",
+  "giai_thich": "Trước đây cả nhà cùng làm ăn nên gia đình là đơn vị kinh tế. Nay mỗi người đi làm riêng, về nhà cần nhất là tình cảm.",
+  "sai": {
+   "A": "Không phải lý do giáo trình nêu.",
+   "C": "Là biến đổi về quy mô.",
+   "D": "Không phải lý do giáo trình nêu."
+  },
+  "meo": "Từ kinh tế sang tình cảm."
+ },
+ "tk-727": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "140",
+  "bai": "c7-b4",
+  "trich": "nó còn bị chi phối bởi các mối quan hệ hòa hợp tình cảm giữa chồng và vợ; cha mẹ và con cái, sự đảm bảo hạnh phúc cá nhân, sinh hoạt tự do, chính đáng của mỗi thành viên",
+  "giai_thich": "Giáo trình viết theo kiểu “không chỉ… mà còn…”. Cả trách nhiệm lẫn tình cảm, hạnh phúc cá nhân đều có vai trò.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Trách nhiệm, tình cảm, hạnh phúc riêng."
+ },
+ "tk-731": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "137",
+  "bai": "c7-b4",
+  "trich": "gia đình Việt Nam đã có sự biến đổi tương đối toàn diện, về quy mô, kết cấu, các chức năng cũng như quan hệ gia đình",
+  "giai_thich": "Câu này kể ba mặt biến đổi, đúng bằng ba phương án đầu.",
+  "sai": {
+   "A": "Đúng nhưng chưa đủ.",
+   "B": "Đúng nhưng chưa đủ.",
+   "C": "Đúng nhưng chưa đủ."
+  },
+  "meo": "Quy mô, chức năng, quan hệ."
+ },
+ "tk-735": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "138",
+  "bai": "c7-b4",
+  "trich": "thể hiện ở việc giảm mức sinh của phụ nữ, giảm số con mong muốn và giảm nhu cầu nhất thiết phải có con trai của các cặp vợ chồng",
+  "giai_thich": "Có ba cái giảm: giảm mức sinh, giảm số con mong muốn, giảm nhu cầu có con trai.",
+  "sai": {
+   "A": "Nhu cầu phải có con trai giảm chứ không tăng.",
+   "C": "Đây là quan niệm của gia đình truyền thống.",
+   "D": "Đã có phương án đúng."
+  },
+  "meo": "Ba cái giảm."
+ },
+ "tk-736": {
+  "chuong": 7,
+  "muc": "3.1",
+  "ten_muc": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "138",
+  "bai": "c7-b4",
+  "trich": "sự bền vững của hôn nhân phụ thuộc rất nhiều vào các yếu tố tâm lý, tình cảm, kinh tế",
+  "giai_thich": "Trước đây có con, có con trai mới giữ được hôn nhân. Nay vợ chồng hợp nhau và có kinh tế mới bền.",
+  "sai": {
+   "A": "Là yếu tố của gia đình truyền thống.",
+   "B": "Là yếu tố của gia đình truyền thống.",
+   "D": "Địa vị xã hội không được nêu."
+  },
+  "meo": "Tâm lý, tình cảm, kinh tế."
+ },
+ "9h-13": {
+  "chuong": 7,
+  "muc": "3.2",
+  "ten_muc": "Phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "143",
+  "bai": "c7-b4",
+  "trich": "tiếp tục phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa",
+  "giai_thich": "Đây là tên phương hướng thứ tư về xây dựng gia đình Việt Nam.",
+  "sai": {
+   "A": "Hòa thuận chỉ là một tiêu chuẩn.",
+   "C": "Không phải tên phong trào.",
+   "D": "Hạnh phúc chỉ là một tiêu chuẩn."
+  },
+  "meo": "Phong trào gia đình văn hóa."
+ },
+ "9h-15": {
+  "chuong": 7,
+  "muc": "3.2",
+  "ten_muc": "Phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "143",
+  "bai": "c7-b4",
+  "trich": "Đó là, gia đình ấm no, hoà thuận, tiến bộ, khoẻ mạnh và hạnh phúc",
+  "giai_thich": "Chiến lược phát triển gia đình đặt mục tiêu gia đình no ấm, tiến bộ, hạnh phúc. Ba chữ này cũng nằm trong tiêu chuẩn gia đình văn hóa.",
+  "sai": {
+   "A": "“Văn minh” là chữ dùng cho xã hội.",
+   "B": "Thiếu “no ấm”.",
+   "C": "Thiếu “no ấm” và “hạnh phúc”."
+  },
+  "meo": "No ấm, tiến bộ, hạnh phúc.",
+  "ghi_chu": "Đề in ngày 29/5/2021; theo tài liệu tham khảo của giáo trình (tr. 144), Quyết định 629/QĐ-TTg ban hành ngày 29/5/2012. Giáo trình không trích nội dung quyết định.",
+  "truc_tiep": false
+ },
+ "9h-29": {
+  "chuong": 7,
+  "muc": "3.2",
+  "ten_muc": "Phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "143",
+  "bai": "c7-b4",
+  "trich": "làm cho gia đình thực sự là tế bào lành mạnh của xã hội, là tổ ấm của mỗi người",
+  "giai_thich": "Gia đình là tế bào của xã hội, nên nhiều gia đình văn hóa thì xã hội văn minh, tiến bộ.",
+  "sai": {
+   "B": "Nhân cách từng người là một phần, chưa phải ý nghĩa chung.",
+   "C": "Phát triển kinh tế là phương hướng thứ hai, không phải ý nghĩa của phong trào này.",
+   "D": "Giữ truyền thống chỉ là một mặt."
+  },
+  "meo": "Tế bào khỏe thì xã hội khỏe.",
+  "ghi_chu": "Giáo trình không nêu nguyên câu trả lời này; đáp án suy ra từ mục tiêu xây dựng gia đình."
+ },
+ "nh-202": {
+  "chuong": 7,
+  "muc": "3.2",
+  "ten_muc": "Phương hướng cơ bản xây dựng và phát triển gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "143",
+  "bai": "c7-b4",
+  "trich": "Đó là, gia đình ấm no, hoà thuận, tiến bộ, khoẻ mạnh và hạnh phúc",
+  "giai_thich": "Đề hỏi nội dung “trực tiếp” của xây dựng gia đình, nên phải nói về chính gia đình.",
+  "sai": {
+   "A": "Là điều kiện bên ngoài gia đình.",
+   "B": "Là điều kiện bên ngoài gia đình.",
+   "D": "Là một phần của nội dung."
+  },
+  "meo": "Trực tiếp thì nói thẳng gia đình no ấm, hạnh phúc.",
+  "ghi_chu": "Giáo trình không dùng đúng cụm “no ấm, bình đẳng, tiến bộ và hạnh phúc”."
+ }
+}
