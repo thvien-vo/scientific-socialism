@@ -860,7 +860,8 @@
    "B": "Trình độ chuyên môn là việc đào tạo, không nằm trong câu này.",
    "C": "Giáo trình viết “bản lĩnh chính trị”, không viết “tư tưởng chính trị”."
   },
-  "meo": "Giáo dục công nhân trẻ: đầu tiên là ý thức giai cấp."
+  "meo": "Giáo dục công nhân trẻ: đầu tiên là ý thức giai cấp.",
+  "ghi_chu": "Đề HK253 hỏi lại câu này nhưng đưa “chủ nghĩa yêu nước” làm phương án đúng. Cả hai ý đều nằm trong cùng một câu của giáo trình."
  },
  "7h-25": {
   "chuong": 2,
@@ -1209,5 +1210,116 @@
   },
   "meo": "Lãnh đạo thuộc về người đại diện cái tiên tiến.",
   "ghi_chu": "Bảng đáp án của ngân hàng câu hỏi chọn phương án gộp hai ý đầu. Theo cách giáo trình lý giải vai trò lãnh đạo của giai cấp công nhân thì lý do là phương thức sản xuất tiên tiến nên đáp án được sửa lại."
+ },
+ "253-05": {
+  "chuong": 2,
+  "muc": "1.3.2",
+  "ten_muc": "Điều kiện chủ quan để giai cấp công nhân thực hiện sứ mệnh lịch sử",
+  "trang": "35",
+  "bai": "c2-b3",
+  "trich": "Đảng Cộng sản là nhân tố chủ quan quan trọng nhất để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình",
+  "giai_thich": "Công nghiệp phát triển thì công nhân đông lên và giỏi nghề hơn. Muốn trưởng thành về ý thức chính trị thì cần có Đảng dẫn đường. Hai việc này đi cùng nhau.",
+  "sai": {
+   "B": "Chuyên chính vô sản có được sau khi giành chính quyền, không phải biện pháp để giai cấp công nhân lớn lên.",
+   "C": "Liên minh giúp thêm sức mạnh từ bên ngoài, không làm bản thân giai cấp công nhân phát triển.",
+   "D": "Nhà nước vô sản cũng là kết quả của cách mạng, đến sau khi đã có Đảng."
+  },
+  "meo": "Công nghiệp cho công nhân số lượng, Đảng cho công nhân ý thức.",
+  "ghi_chu": "Giáo trình bản 2019 không có câu nói về “hai biện pháp cơ bản”. Đáp án giữ theo bảng tham khảo và hợp với hai điều kiện chủ quan ở mục này.",
+  "truc_tiep": false
+ },
+ "253-08": {
+  "chuong": 2,
+  "muc": "1.3.2",
+  "ten_muc": "Điều kiện chủ quan để giai cấp công nhân thực hiện sứ mệnh lịch sử",
+  "trang": "36",
+  "bai": "c2-b3",
+  "trich": "do giai cấp công nhân thông qua đội tiên phong của nó là Đảng Cộng sản lãnh đạo",
+  "giai_thich": "Cả giai cấp không thể cùng lúc trực tiếp lãnh đạo. Giai cấp công nhân lãnh đạo khối liên minh qua đội tiên phong của mình là Đảng Cộng sản.",
+  "sai": {
+   "B": "Là tổ chức của thanh niên, không lãnh đạo khối liên minh.",
+   "C": "Là nơi tập hợp các lực lượng, không phải đội tiên phong của giai cấp công nhân.",
+   "D": "Công đoàn bảo vệ quyền lợi của công nhân, không giữ vai trò lãnh đạo cách mạng."
+  },
+  "meo": "Công nhân lãnh đạo thông qua Đảng."
+ },
+ "253-09": {
+  "chuong": 2,
+  "muc": "3.2",
+  "ten_muc": "Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay",
+  "trang": "43",
+  "bai": "c2-b5",
+  "trich": "khắc phục những nhược điểm, hạn chế vốn có do hoàn cảnh lịch sử và nguồn gốc xã hội sinh ra (tâm lý tiểu nông, lối sống nông dân",
+  "giai_thich": "Nếp làm ăn nhỏ lẻ, tùy hứng trái với nếp nhà máy đúng giờ, đúng quy trình. Phần văn hóa tư tưởng ngay sau đó nêu việc “rèn luyện lối sống, tác phong công nghiệp, văn minh, hiện đại” (tr. 44).",
+  "sai": {
+   "A": "Gần nghĩa nhưng nói chung chung, giáo trình dùng cụm “tác phong công nghiệp”.",
+   "B": "Làm việc tập thể chưa đủ, vì nông dân cũng có lúc làm chung.",
+   "D": "Kỷ luật chỉ là một phần của tác phong công nghiệp."
+  },
+  "meo": "Bỏ nếp tiểu nông thì tập tác phong công nghiệp.",
+  "ghi_chu": "Giáo trình nói công nghiệp hóa, hiện đại hóa là điều kiện để khắc phục tâm lý tiểu nông, còn việc rèn tác phong công nghiệp nằm ở đoạn sau. Đáp án ghép hai ý này, đúng với bảng tham khảo.",
+  "truc_tiep": false
+ },
+ "253-20": {
+  "chuong": 2,
+  "muc": "1.3.1",
+  "ten_muc": "Điều kiện khách quan quy định sứ mệnh lịch sử của giai cấp công nhân",
+  "trang": "34",
+  "bai": "c2-b3",
+  "trich": "Thứ nhất, do địa vị kinh tế của giai cấp công nhân quy định Giai cấp công nhân là con đẻ, là sản phẩm của nền đại công nghiệp",
+  "giai_thich": "Giáo trình nêu hai điều kiện khách quan là địa vị kinh tế và địa vị chính trị - xã hội. Trong bốn phương án chỉ có một ý nói về địa vị.",
+  "sai": {
+   "A": "Nêu vai trò làm ra của cải, chưa gọi đúng tên điều kiện là địa vị kinh tế.",
+   "B": "Là phẩm chất có được nhờ địa vị ấy, không phải điều kiện quy định.",
+   "D": "Là tác động của nền công nghiệp lên công nhân, không phải điều kiện giáo trình nêu."
+  },
+  "meo": "Khách quan thì tìm chữ “địa vị”."
+ },
+ "253-32": {
+  "chuong": 2,
+  "muc": "3.1",
+  "ten_muc": "Đặc điểm của giai cấp công nhân Việt Nam",
+  "trang": "42",
+  "bai": "c2-b5",
+  "trich": "cùng với việc xây dựng, phát triển giai cấp công nhân lớn mạnh, hiện đại, phải đặc biệt coi trọng công tác xây dựng, chỉnh đốn Đảng",
+  "giai_thich": "Hai chữ “hiện đại” và “lớn mạnh” đi liền nhau khi nói về xây dựng giai cấp công nhân: lớn mạnh về số lượng và chất lượng, hiện đại về tri thức và tay nghề.",
+  "sai": {
+   "B": "Không phải cụm từ dùng cho giai cấp công nhân.",
+   "C": "Nghe hợp lý nhưng không phải cụm từ dùng cho giai cấp công nhân.",
+   "D": "Là phẩm chất cần có, không phải phương hướng xây dựng."
+  },
+  "meo": "Công nhân: hiện đại, lớn mạnh.",
+  "ghi_chu": "Giáo trình in năm 2019 nên chưa có Đại hội XIII (01/2021). Bạn nên đối chiếu thêm với Văn kiện Đại hội XIII."
+ },
+ "253-36": {
+  "chuong": 2,
+  "muc": "3.2",
+  "ten_muc": "Nội dung sứ mệnh lịch sử của giai cấp công nhân Việt Nam hiện nay",
+  "trang": "44",
+  "bai": "c2-b5",
+  "trich": "thường xuyên giáo dục cho các thế hệ công nhân và lao động trẻ ở nước ta về ý thức giai cấp, bản lĩnh chính trị, chủ nghĩa yêu nước và chủ nghĩa quốc tế",
+  "giai_thich": "Giáo trình kể bốn thứ cần giáo dục: ý thức giai cấp, bản lĩnh chính trị, chủ nghĩa yêu nước, chủ nghĩa quốc tế. Trong bốn phương án chỉ có một ý nằm trong danh sách này.",
+  "sai": {
+   "B": "Cần thiết nhưng không có trong danh sách bốn điều.",
+   "C": "Là việc đào tạo nghề, không nằm trong câu này.",
+   "D": "Không có trong danh sách bốn điều."
+  },
+  "meo": "Bốn điều: giai cấp, bản lĩnh, yêu nước, quốc tế.",
+  "ghi_chu": "Đề HK211 ca 7h có câu hỏi giống hệt nhưng đáp án là ý thức giai cấp. Cả hai đều đúng vì cùng nằm trong một câu của giáo trình, hãy xem phương án nào xuất hiện trong đề."
+ },
+ "253-40": {
+  "chuong": 2,
+  "muc": "1.1.a",
+  "ten_muc": "Giai cấp công nhân trên phương diện kinh tế - xã hội",
+  "trang": "28",
+  "bai": "c2-b1",
+  "trich": "Đó là giai cấp của những người lao động không sở hữu tư liệu sản xuất chủ yếu của xã hội",
+  "giai_thich": "Địa vị kinh tế - xã hội trước hết là chuyện ai có tư liệu sản xuất. Công nhân không có nên phải bán sức lao động và bị bóc lột giá trị thặng dư.",
+  "sai": {
+   "A": "Là hệ quả của việc không có tư liệu sản xuất.",
+   "B": "Cũng là hệ quả, vì ai sở hữu thì người đó quản lý.",
+   "D": "Nói chung chung, giáo trình nêu thẳng là không sở hữu tư liệu sản xuất chủ yếu."
+  },
+  "meo": "Địa vị kinh tế thì hỏi: có tư liệu sản xuất không?"
  }
 }

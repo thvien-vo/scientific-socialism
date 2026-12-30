@@ -2,14 +2,18 @@
 """Sinh src/exams.json từ src/bank.json, src/lesson_questions.json.
 
 - Đề theo chương: 20 câu; hai đề cùng chương trùng nhau 10–30%.
-- Thi thử: 6 đề 40 câu, các đề không trùng nhau. Số câu mỗi chương theo tỉ lệ cộng dồn của 4 đề thật.
+- Thi thử: 6 đề 40 câu, các đề không trùng nhau. Số câu mỗi chương theo tỉ lệ cộng dồn của 4 đề thật đầu tiên.
   Khoảng 75% số câu đã có trong đề theo chương; phần còn lại là câu để dành, chỉ gặp ở thi thử (hoặc thi thật).
 - Thi thật: giữ đúng thứ tự câu của đề gốc.
+- Đề thêm sau (THAT_MOI): chỉ thêm vào mục Thi thật. Câu mới KHÔNG tham gia sinh đề chương và thi thử,
+  để danh sách câu của các đề đã có không đổi (người học đã lưu lịch sử làm bài theo đề).
 Mọi câu gốc trong ngân hàng đều có mặt trong ít nhất một đề. Chạy lại cho kết quả y hệt (hạt giống cố định).
 """
 import collections, itertools, json, pathlib, random
 SRC = pathlib.Path(__file__).resolve().parent.parent / 'src'
-Q = json.load(open(SRC / 'bank.json', encoding='utf-8'))
+TAT_CA = json.load(open(SRC / 'bank.json', encoding='utf-8'))
+THAT_MOI = {'HK253': '253'}  # đề thật thêm sau khi đã chốt đề chương và thi thử
+Q = [q for q in TAT_CA if q['id'].split('-')[0] not in THAT_MOI.values()]
 LQ = json.load(open(SRC / 'lesson_questions.json', encoding='utf-8'))
 bai = {i: l for l, ids in LQ.items() for i in ids}
 rd = random.Random(2019)
@@ -75,7 +79,18 @@ for m in mocks:
     p = sum(i in luyen_het for i in m) / 40
     assert len(set(m)) == 40 and .3 <= p <= .8, p
     print('Thi thử:', dict(sorted(collections.Counter(QB[i]['ch'] for i in m).items())), f'đã gặp {p:.0%}')
-goc = {q['id'] for q in Q if q['group'] == q['id']}
-assert goc <= luyen_het | set(sum(mocks, [])), 'còn câu chưa vào đề nào'
-print('Đề thật:', {k: len(v) for k, v in real.items()}, dict(sorted(dem.items())), {c: f'{dem[c] / tong:.1%}' for c in sorted(dem)})
+CH = {q['id']: q['ch'] for q in TAT_CA}
+real.update({ten: sorted(i for i in CH if i.startswith(t + '-')) for ten, t in THAT_MOI.items()})
+goc = {q['id'] for q in TAT_CA if q['group'] == q['id']}
+assert goc <= luyen_het | set(sum(mocks + list(real.values()), [])), 'còn câu chưa vào đề nào'
+
+
+def trong_so(ids):
+    d = collections.Counter(CH[i] for i in ids)
+    return ' · '.join(f'C{c} {d[c]} ({d[c] / len(ids):.1%})' for c in KH)
+
+
+for ten, ids in real.items(): print(f'Trọng số chương {ten} ({len(ids)} câu):', trong_so(ids))
+print('4 đề thật đầu (dùng để chia thi thử):', trong_so([i for ten in THAT for i in real[ten]]))
+print(f'Cả {len(real)} đề thật:', trong_so(sum(real.values(), [])))
 json.dump(dict(practice=practice, mocks=mocks, real=real), open(SRC / 'exams.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

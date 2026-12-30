@@ -22,7 +22,8 @@ for ch in '1234567':
         exams.append(dict(id=f'c{ch}-{i}', kind='chuong', ch=int(ch), name=f'Chương {ch} – Đề {i}', min=30, qs=t))
 for i, t in enumerate(E['mocks'], 1):
     exams.append(dict(id=f'tt-{i}', kind='thithu', name=f'Thi thử – Đề {i}', min=50, qs=t))
-meta = {'HK211 ca 7h': ('hk211-7h', 'Học kỳ 211 · ca 7h00', '09/12/2021 · được dùng tài liệu', 50),
+meta = {'HK253': ('hk253-1714', 'HK253 – Mã đề 1714', 'Đáp án theo bảng tham khảo kèm đề, đã đối chiếu từng câu với giáo trình', 50),
+        'HK211 ca 7h': ('hk211-7h', 'Học kỳ 211 · ca 7h00', '09/12/2021 · được dùng tài liệu', 50),
         'HK211 ca 9h': ('hk211-9h', 'Học kỳ 211 · ca 9h00', '09/12/2021 · được dùng tài liệu', 50),
         'HK203': ('hk203', 'Học kỳ 203', 'Đề gốc 40 câu, bản còn lại có 38 câu (thiếu câu 4 và câu 22)', 60),
         'HK202': ('hk202', 'Học kỳ 202 · đề không đầy đủ', 'Chỉ còn câu 15 đến câu 40 của đề 40 câu · đề gốc 60 phút', 39)}

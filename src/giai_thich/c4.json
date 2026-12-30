@@ -1091,5 +1091,125 @@
    "D": "Đề hỏi “chủ yếu” nên chỉ chọn một."
   },
   "meo": "Pháp quyền dùng pháp luật."
+ },
+ "253-02": {
+  "chuong": 4,
+  "muc": "1.1.1",
+  "ten_muc": "Quan niệm về dân chủ",
+  "trang": "68",
+  "bai": "c4-b1",
+  "trich": "dân chủ là sản phẩm và là thành quả của quá trình đấu tranh giai cấp cho những giá trị tiến bộ của nhân loại",
+  "giai_thich": "Quyền dân chủ không tự nhiên có. Người bị áp bức phải đấu tranh mới giành được, nên giáo trình gọi dân chủ là thành quả của đấu tranh giai cấp.",
+  "sai": {
+   "A": "Dân chủ có giá trị văn hóa, nhưng câu định nghĩa không nói nó là thành quả của phát triển văn hóa.",
+   "C": "Dân chủ gắn với nhà nước, nhưng nhà nước là hình thức tổ chức chứ không phải quá trình sinh ra dân chủ.",
+   "D": "Nói quá chung, không chỉ ra động lực trực tiếp là đấu tranh giai cấp."
+  },
+  "meo": "“Thành quả” thì phải đấu tranh mới có."
+ },
+ "253-03": {
+  "chuong": 4,
+  "muc": "2.1.1",
+  "ten_muc": "Sự ra đời của nhà nước xã hội chủ nghĩa",
+  "trang": "77",
+  "bai": "c4-b3",
+  "trich": "nhà nước xã hội chủ nghĩa là nhà nước mà ở đó, sự thống trị chính trị thuộc về giai cấp công nhân",
+  "giai_thich": "Đây là câu định nghĩa nhà nước xã hội chủ nghĩa. Nhà nước này do cách mạng xã hội chủ nghĩa sinh ra, mà giai cấp lãnh đạo cuộc cách mạng ấy là giai cấp công nhân.",
+  "sai": {
+   "A": "Nói chung chung, thời nào cũng có giai cấp cách mạng của thời đó.",
+   "B": "Nông dân là lực lượng liên minh, không giữ vai trò thống trị chính trị.",
+   "D": "Tiểu tư sản không đại diện cho phương thức sản xuất mới nên không lãnh đạo."
+  },
+  "meo": "Nhà nước xã hội chủ nghĩa: công nhân thống trị chính trị, nhân dân làm chủ."
+ },
+ "253-12": {
+  "chuong": 4,
+  "muc": "1.2.1",
+  "ten_muc": "Quá trình ra đời của nền dân chủ xã hội chủ nghĩa",
+  "trang": "73",
+  "bai": "c4-b2",
+  "trich": "dân chủ xã hội chủ nghĩa là nền dân chủ cao hơn về chất so với nền dân chủ tư sản",
+  "giai_thich": "Dân chủ tư sản đứng ngay trước dân chủ xã hội chủ nghĩa trong lịch sử, nên giáo trình lấy nó để so sánh. Dân chủ tư sản là của thiểu số có của, còn dân chủ xã hội chủ nghĩa là của đa số nhân dân.",
+  "sai": {
+   "A": "Là hình thức manh nha thời nguyên thủy, giáo trình không đem ra so về chất.",
+   "B": "Dân chủ vô sản chính là dân chủ xã hội chủ nghĩa, không thể cao hơn chính nó.",
+   "D": "Giáo trình không xếp phong kiến thành một nền dân chủ trong lịch sử."
+  },
+  "meo": "Cao hơn về chất so với nền liền trước: tư sản."
+ },
+ "253-22": {
+  "chuong": 4,
+  "muc": "3.2.1",
+  "ten_muc": "Quan niệm và đặc điểm của nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam",
+  "trang": "85",
+  "bai": "c4-b5",
+  "trich": "Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân",
+  "giai_thich": "Bản chất là của giai cấp công nhân, nhưng người được phục vụ là toàn thể nhân dân. Đây cũng là điểm khác với các nhà nước pháp quyền khác.",
+  "sai": {
+   "B": "Nông dân chỉ là một bộ phận của nhân dân.",
+   "C": "Dễ nhầm vì có chữ “bản chất giai cấp công nhân”, nhưng lợi ích phục vụ không chỉ của riêng công nhân.",
+   "D": "Công dân là khái niệm pháp lý, giáo trình dùng chữ “nhân dân”."
+  },
+  "meo": "Bản chất công nhân, phục vụ nhân dân."
+ },
+ "253-23": {
+  "chuong": 4,
+  "muc": "3.3.1",
+  "ten_muc": "Phát huy dân chủ xã hội chủ nghĩa ở Việt Nam hiện nay",
+  "trang": "86",
+  "bai": "c4-b4",
+  "trich": "tất cả các chính sách, pháp luật đều phải dựa vào ý chí, nguyện vọng của nhân dân",
+  "giai_thich": "Câu ngay trước đó ghi “Nhà nước phải đảm bảo quyền con người là giá trị cao nhất” (tr. 86). Muốn vậy thì luật phải nói đúng điều nhân dân muốn.",
+  "sai": {
+   "A": "Mong muốn của từng cá nhân có thể trái nhau, không thể làm gốc cho luật chung.",
+   "B": "Dựa vào quyền lực nhà nước thì dễ thành áp đặt lên dân.",
+   "D": "Có tập quán đã lạc hậu, không thể làm căn cứ bảo đảm quyền con người."
+  },
+  "meo": "Luật dựa vào ý chí, nguyện vọng của dân."
+ },
+ "253-25": {
+  "chuong": 4,
+  "muc": "2.1.2",
+  "ten_muc": "Bản chất của nhà nước xã hội chủ nghĩa",
+  "trang": "78",
+  "bai": "c4-b3",
+  "trich": "Việc chăm lo cho lợi ích của đại đa số nhân dân lao động trở thành mục tiêu hàng đầu của nhà nước xã hội chủ nghĩa",
+  "giai_thich": "Nhà nước bóc lột chăm lo cho thiểu số có của. Nhà nước xã hội chủ nghĩa thì ngược lại, đặt lợi ích của số đông người lao động lên đầu.",
+  "sai": {
+   "A": "Nhà nước xã hội chủ nghĩa không lập ra tầng lớp đặc quyền.",
+   "B": "Đó là mục tiêu của các nhà nước bóc lột trước đây.",
+   "D": "Đó là đặc điểm của nhà nước tư sản."
+  },
+  "meo": "Mục tiêu hàng đầu: lợi ích của số đông."
+ },
+ "253-26": {
+  "chuong": 4,
+  "muc": "1.1.1",
+  "ten_muc": "Quan niệm về dân chủ",
+  "trang": "69",
+  "bai": "c4-b1",
+  "trich": "về phương diện quyền lực, dân chủ là quyền lực thuộc về nhân dân, nhân dân là chủ nhân của nhà nước",
+  "giai_thich": "Giáo trình xét dân chủ trên ba phương diện: quyền lực, chế độ xã hội, tổ chức và quản lý xã hội. Ở phương diện quyền lực, dân chủ là quyền lực của nhân dân.",
+  "sai": {
+   "A": "Chuyên chế là trái ngược với dân chủ.",
+   "C": "Quý tộc chỉ là một số ít người.",
+   "D": "Nếu quyền lực chỉ thuộc giai cấp thống trị thì nhân dân không phải là chủ."
+  },
+  "meo": "Dân chủ: dân là chủ của quyền lực."
+ },
+ "253-34": {
+  "chuong": 4,
+  "muc": "1.2.2",
+  "ten_muc": "Bản chất của nền dân chủ xã hội chủ nghĩa",
+  "trang": "75",
+  "bai": "c4-b2",
+  "trich": "phải coi lợi ích kinh tế của người lao động là động lực cơ bản nhất có sức thúc đẩy kinh tế - xã hội phát triển",
+  "giai_thich": "Người ta làm việc hăng hái nhất khi công sức đem lại thu nhập cho chính mình. Vì vậy giáo trình đặt lợi ích kinh tế của người lao động lên đầu.",
+  "sai": {
+   "A": "Lợi ích chính trị quan trọng, nhưng không phải động lực cơ bản nhất của kinh tế.",
+   "B": "Văn hóa là động lực phát triển, nhưng câu này nói về kinh tế.",
+   "D": "Giáo trình ghi “lợi ích kinh tế”, không ghi lợi ích xã hội."
+  },
+  "meo": "Động lực cơ bản nhất là lợi ích kinh tế."
  }
 }

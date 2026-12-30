@@ -607,5 +607,113 @@
   },
   "meo": "Trực tiếp thì nói thẳng gia đình no ấm, hạnh phúc.",
   "ghi_chu": "Giáo trình không dùng đúng cụm “no ấm, bình đẳng, tiến bộ và hạnh phúc”."
+ },
+ "253-13": {
+  "chuong": 7,
+  "muc": "2.4",
+  "ten_muc": "Chế độ hôn nhân tiến bộ",
+  "trang": "136",
+  "bai": "c7-b3",
+  "trich": "Hôn nhân một vợ một chồng đã xuất hiện từ sớm trong lịch sử xã hội loài người, khi có sự thắng lợi của chế độ tư hữu đối với chế độ công hữu nguyên thủy",
+  "giai_thich": "Xã hội có chế độ tư hữu đầu tiên sau thời công hữu nguyên thủy là xã hội chiếm hữu nô lệ.",
+  "sai": {
+   "A": "Xã hội tư bản ra đời rất muộn, không thể là lúc bắt đầu.",
+   "B": "Xã hội nguyên thủy còn là công hữu, chưa có tư hữu thắng lợi.",
+   "C": "Là xã hội tương lai, không phải nơi hình thức gia đình này bắt đầu."
+  },
+  "meo": "Tư hữu thắng thì có một vợ một chồng.",
+  "ghi_chu": "Giáo trình chỉ nói mốc tư hữu thắng công hữu nguyên thủy, không gọi tên xã hội chiếm hữu nô lệ."
+ },
+ "253-27": {
+  "chuong": 7,
+  "muc": "1.3",
+  "ten_muc": "Chức năng cơ bản của gia đình",
+  "trang": "132",
+  "bai": "c7-b2",
+  "trich": "gia đình là đơn vị duy nhất tham gia vào quá trình sản xuất và tái sản xuất ra sức lao động cho xã hội",
+  "giai_thich": "Nhà máy, hợp tác xã cũng làm ra của cải, nhưng chỉ gia đình sinh ra, nuôi lớn và phục hồi sức lực cho người lao động.",
+  "sai": {
+   "A": "Các đơn vị kinh tế khác cũng làm ra tư liệu lao động.",
+   "B": "Là khái niệm rộng gồm cả công cụ, giáo trình không dùng ở đây.",
+   "D": "Các đơn vị kinh tế khác cũng tạo ra nguyên liệu, đối tượng lao động."
+  },
+  "meo": "Chỉ gia đình mới “làm ra” sức lao động."
+ },
+ "253-28": {
+  "chuong": 7,
+  "muc": "1.3",
+  "ten_muc": "Chức năng cơ bản của gia đình",
+  "trang": "133",
+  "bai": "c7-b2",
+  "trich": "Với chức năng văn hóa, gia đình là nơi lưu giữ truyền thống văn hóa của dân tộc cũng như tộc người",
+  "giai_thich": "Cha mẹ làm gương, con cháu hiếu thảo là nếp sống đẹp truyền từ đời này sang đời khác. Đó là truyền thống văn hóa được giữ trong gia đình.",
+  "sai": {
+   "A": "Hiếu thảo xuất phát từ tình cảm và đạo lý, không phải do luật ép buộc.",
+   "B": "Không nói tới tiền bạc hay của cải.",
+   "D": "Không nói tới quyền lực hay nhà nước."
+  },
+  "meo": "Nếp nhà đẹp là văn hóa.",
+  "ghi_chu": "Giáo trình không nêu ví dụ cha mẹ mẫu mực, con cháu hiếu thảo. Đáp án giữ theo bảng tham khảo và suy ra từ chức năng văn hóa của gia đình.",
+  "truc_tiep": false
+ },
+ "253-30": {
+  "chuong": 7,
+  "muc": "1.2",
+  "ten_muc": "Vị trí của gia đình trong xã hội",
+  "trang": "129",
+  "bai": "c7-b1",
+  "trich": "Gia đình có vai trò quyết định đối với sự tồn tại, vận động và phát triển của xã hội",
+  "giai_thich": "Câu này đứng ngay dưới đề mục “Gia đình là tế bào của xã hội” (tr. 129). Cơ thể sống nhờ tế bào, xã hội tồn tại nhờ gia đình, tức là nói về vai trò.",
+  "sai": {
+   "A": "Không nói gia đình lập ra để làm gì.",
+   "C": "Không mô tả gia đình mang tính gì.",
+   "D": "Không kể gia đình có những nét riêng nào."
+  },
+  "meo": "Tế bào nuôi cơ thể: đó là vai trò."
+ },
+ "253-31": {
+  "chuong": 7,
+  "muc": "2.2",
+  "ten_muc": "Cơ sở chính trị - xã hội",
+  "trang": "135",
+  "bai": "c7-b3",
+  "trich": "Hệ thống pháp luật và chính sách xã hội đó vừa định hướng vừa thúc đẩy quá trình hình thành gia đình mới",
+  "giai_thich": "Nhà nước quản lý bằng pháp luật, trong đó có Luật Hôn nhân và Gia đình, và hỗ trợ bằng chính sách xã hội như dân số, việc làm, y tế, bảo hiểm.",
+  "sai": {
+   "A": "Chủ trương là của Đảng, còn đề hỏi công cụ của Nhà nước.",
+   "B": "Đường lối do Đảng đề ra, phương án này lại thiếu pháp luật.",
+   "D": "Có pháp luật nhưng thiếu chính sách xã hội."
+  },
+  "meo": "Nhà nước dùng hai thứ: pháp luật và chính sách xã hội."
+ },
+ "253-35": {
+  "chuong": 7,
+  "muc": "1.2",
+  "ten_muc": "Vị trí của gia đình trong xã hội",
+  "trang": "129",
+  "bai": "c7-b1",
+  "trich": "Một mặt là sản xuất ra tư liệu sinh hoạt: thực phẩm, quần áo, nhà ở và những công cụ cần thiết để sản xuất ra những thứ đó; mặt khác là sự sản xuất ra bản thân con người, là sự truyền nòi giống",
+  "giai_thich": "Ph.Ăngghen chia sản xuất thành hai loại: làm ra đồ dùng để sống và sinh ra con người. Đề đã cho loại thứ nhất nên chọn loại thứ hai.",
+  "sai": {
+   "A": "Đã nằm trong loại thứ nhất.",
+   "C": "Gia đình có tạo ra giá trị tinh thần, nhưng câu của Ph.Ăngghen không nói ý này.",
+   "D": "Không phải loại sản xuất mà Ph.Ăngghen nêu."
+  },
+  "meo": "Hai loại sản xuất: đồ dùng và con người."
+ },
+ "253-38": {
+  "chuong": 7,
+  "muc": "2.2",
+  "ten_muc": "Cơ sở chính trị - xã hội",
+  "trang": "134",
+  "bai": "c7-b3",
+  "trich": "Chính quyền xô viết, một chính quyền của nhân dân lao động, chính quyền đầu tiên và duy nhất trên thế giớ đã hủy bỏ tất cả những đặc quyền gắn liền với chế độ tư hữu, những đặc quyền của người đàn ông trong gia đình",
+  "giai_thich": "Đây là lời V.I.Lênin nói về chính quyền ra đời sau Cách mạng Tháng Mười Nga. Chính quyền này xóa các luật cũ đặt phụ nữ thấp hơn nam giới.",
+  "sai": {
+   "A": "Nhà nước phong kiến bảo vệ quyền gia trưởng của người đàn ông.",
+   "B": "Luật tư sản vẫn dành đặc quyền cho nam giới, theo lời Lênin.",
+   "C": "Cũng là nhà nước của giai cấp tư sản, vẫn giữ đặc quyền cho nam giới."
+  },
+  "meo": "Lênin khen “đầu tiên và duy nhất” là khen Xô viết."
  }
 }

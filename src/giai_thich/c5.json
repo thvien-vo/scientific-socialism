@@ -334,5 +334,67 @@
    "D": "Là một việc cần làm."
   },
   "meo": "Tăng trưởng, văn hóa, công bằng, môi trường."
+ },
+ "253-04": {
+  "chuong": 5,
+  "muc": "1.2",
+  "ten_muc": "Sự biến đổi có tính qui luật của cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "91",
+  "bai": "c5-b1",
+  "trich": "sản xuất kinh tế và cơ cấu xã hội - cơ cấu này tất yếu phải do sản xuất kinh tế mà ra",
+  "giai_thich": "Đây là lời Ph.Ăngghen được giáo trình dẫn. Con người làm ăn theo cách nào thì xã hội chia thành các nhóm, các giai cấp theo cách ấy.",
+  "sai": {
+   "A": "Là một mặt của sản xuất, nhưng câu trích nêu cả “sản xuất kinh tế”.",
+   "C": "Gần nghĩa nhưng không phải cụm từ giáo trình dùng khi nói về cơ cấu xã hội.",
+   "D": "Người lao động là một bộ phận nằm trong cơ cấu xã hội, không phải yếu tố quyết định nó."
+  },
+  "meo": "Cơ cấu xã hội do sản xuất kinh tế mà ra."
+ },
+ "253-10": {
+  "chuong": 5,
+  "muc": "3.1",
+  "ten_muc": "Cơ cấu xã hội - giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
+  "trang": "96",
+  "bai": "c5-b3",
+  "trich": "Đội ngũ trí thức là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước và hội nhập quốc tế",
+  "giai_thich": "Đề chép gần nguyên câu của giáo trình. Trí thức làm việc bằng trí óc, tạo ra tri thức mới, nên được gọi là lực lượng lao động sáng tạo đặc biệt.",
+  "sai": {
+   "A": "Giai cấp công nhân là lực lượng lãnh đạo và đi đầu, không gắn với cụm “lao động sáng tạo đặc biệt”.",
+   "B": "Doanh nhân được nói tới ở vai trò phát triển kinh tế, giải quyết việc làm.",
+   "C": "Thanh niên là nguồn lao động trẻ, là rường cột của nước nhà."
+  },
+  "meo": "“Sáng tạo đặc biệt” đi với trí thức."
+ },
+ "253-14": {
+  "chuong": 5,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm và vị trí của cơ cấu xã hội - giai cấp trong cơ cấu xã hội",
+  "trang": "90",
+  "bai": "c5-b1",
+  "trich": "cơ cấu xã hội – giai cấp là căn cứ cơ bản để từ đó xây dựng chính sách phát triển kinh tế, văn hóa, xã hội của mỗi xã hội trong từng giai đoạn lịch sử cụ thể",
+  "giai_thich": "Cơ cấu này gắn với sở hữu, với nhà nước và chi phối các cơ cấu khác. Biết rõ các giai cấp đang ra sao thì mới đặt chính sách cho đúng.",
+  "sai": {
+   "A": "Có ích khi tính việc làm, nhưng không phải căn cứ cơ bản.",
+   "B": "Chỉ cho biết tình hình các tôn giáo, không chi phối toàn xã hội.",
+   "C": "Chỉ cho biết số người và phân bố dân cư."
+  },
+  "meo": "“Căn cứ cơ bản” luôn là xã hội - giai cấp."
+ },
+ "253-37": {
+  "chuong": 5,
+  "muc": "1.1",
+  "ten_muc": "Khái niệm và vị trí của cơ cấu xã hội - giai cấp trong cơ cấu xã hội",
+  "trang": "90",
+  "bai": "c5-b1",
+  "trich": "qua đó thấy rõ thực trạng, qui mô, vai trò, sứ mệnh và tương lai của các giai cấp, tầng lớp trong sự biến đổi cơ cấu xã hội và phát triển xã hội",
+  "giai_thich": "Nghiên cứu một loại cơ cấu là để biết nó gồm những phần nào, mỗi phần chiếm bao nhiêu và đang thay đổi ra sao. Với cơ cấu nghề nghiệp, đó là thực trạng và tỷ trọng các ngành nghề.",
+  "sai": {
+   "A": "Tiêu chuẩn nghề là việc của đào tạo nghề, không phải của nghiên cứu cơ cấu.",
+   "B": "Nghiên cứu cơ cấu không nhằm xếp nghề nào quan trọng hơn.",
+   "C": "Mới chỉ kể tên các ngành nghề, chưa cho biết tỷ lệ giữa chúng."
+  },
+  "meo": "Đã nói “cơ cấu” là nói tới tỷ trọng.",
+  "ghi_chu": "Giáo trình chỉ kể tên cơ cấu xã hội - nghề nghiệp, không nêu mục đích nghiên cứu riêng. Câu trích nói về cơ cấu xã hội - giai cấp; đáp án giữ theo bảng tham khảo.",
+  "truc_tiep": false
  }
 }

@@ -832,5 +832,128 @@
    "D": "Vận động cả quần chúng, không chỉ tuyên truyền giáo dân."
   },
   "meo": "Thực chất cũng là vận động quần chúng."
+ },
+ "253-15": {
+  "chuong": 6,
+  "muc": "2.1",
+  "ten_muc": "Chủ nghĩa Mác - Lênin về tôn giáo",
+  "trang": "114",
+  "bai": "c6-b3",
+  "trich": "Tôn giáo và tín ngưỡng không đồng nhất, nhưng có giao thoa nhất định",
+  "giai_thich": "Tôn giáo nào cũng có niềm tin, tức là có tín ngưỡng. Nhưng nhiều tín ngưỡng như thờ cúng tổ tiên không phải tôn giáo, nên tín ngưỡng rộng hơn.",
+  "sai": {
+   "A": "Ngược lại, tôn giáo mới hẹp hơn.",
+   "B": "Giáo trình nói rõ là không đồng nhất.",
+   "C": "Hai cái giao thoa nhau, không đối lập."
+  },
+  "meo": "Tôn giáo nào cũng là tín ngưỡng, không có chiều ngược lại.",
+  "ghi_chu": "Giáo trình chỉ nói hai khái niệm giao thoa, không nói cái nào rộng hơn."
+ },
+ "253-16": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "107",
+  "bai": "c6-b1",
+  "trich": "Xu hướng này thể hiện rõ nét trong phong trào đấu tranh giành độc lập dân tộc của các dân tộc thuộc địa và phụ thuộc",
+  "giai_thich": "Có độc lập thì dân tộc mới tự chọn được chế độ chính trị và con đường phát triển của mình. Vì vậy độc lập dân tộc là đích chính trị mà các dân tộc hướng tới.",
+  "sai": {
+   "A": "Là một quyền của dân tộc, còn đề hỏi mục tiêu cần đạt tới.",
+   "B": "Là xu hướng xích lại gần nhau, diễn ra khi các dân tộc đã độc lập.",
+   "D": "Là nguyên tắc trong quan hệ giữa các dân tộc."
+  },
+  "meo": "Quyền là tự quyết, đích là độc lập.",
+  "ghi_chu": "Giáo trình không có câu nào gọi thẳng “mục tiêu chính trị của mỗi quốc gia”. Đáp án giữ theo bảng tham khảo, dễ nhầm với phương án về quyền tự quyết.",
+  "truc_tiep": false
+ },
+ "253-18": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "108",
+  "bai": "c6-b1",
+  "trich": "phải đấu tranh chống chủ nghĩa phân biệt chủng tộc, chủ nghĩa dân tộc cực đoan",
+  "giai_thich": "Câu này nằm trong nội dung thứ nhất của Cương lĩnh, “Các dân tộc hoàn toàn bình đẳng” (tr. 108). Phân biệt chủng tộc là coi dân tộc này hơn dân tộc kia, tức là trái với bình đẳng.",
+  "sai": {
+   "B": "Tự quyết nói về quyền tự chọn vận mệnh, và Cương lĩnh ghi là “được quyền tự quyết”.",
+   "C": "Không phải một nội dung của Cương lĩnh dân tộc.",
+   "D": "Không phải một nội dung của Cương lĩnh dân tộc."
+  },
+  "meo": "Chống phân biệt thì phải bình đẳng."
+ },
+ "253-19": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "105",
+  "bai": "c6-b1",
+  "trich": "trải qua các hình thức cộng đồng từ thấp đến cao, bao gồm: thị tộc, bộ lạc, bộ tộc, dân tộc",
+  "giai_thich": "Nhiều thị tộc hợp thành bộ lạc, nhiều bộ lạc hợp thành bộ tộc, rồi mới tới dân tộc.",
+  "sai": {
+   "A": "Đảo hai bước đầu, thị tộc có trước bộ lạc.",
+   "B": "Đưa bộ tộc lên đầu, trong khi nó đứng ngay trước dân tộc.",
+   "D": "Dân tộc là hình thức cao nhất nên phải đứng cuối."
+  },
+  "meo": "Thị, lạc, tộc, dân: thị tộc, bộ lạc, bộ tộc, dân tộc."
+ },
+ "253-21": {
+  "chuong": 6,
+  "muc": "1.1",
+  "ten_muc": "Chủ nghĩa Mác – Lênin về dân tộc",
+  "trang": "108",
+  "bai": "c6-b1",
+  "trich": "Đó là quyền của các dân tộc tự quyết định lấy vận mệnh của dân tộc mình, quyền tự lựa chọn chế độ chính trị và con đường phát triển của dân tộc mình",
+  "giai_thich": "Tự quyết nghĩa là tự mình quyết định việc của mình. Với một dân tộc, việc lớn nhất là vận mệnh của đất nước.",
+  "sai": {
+   "A": "Tự nguyện liên hiệp chỉ là một mặt của quyền tự quyết, và không phải liên hiệp tất cả.",
+   "B": "Bình đẳng là nội dung thứ nhất của Cương lĩnh, không phải nội dung tự quyết.",
+   "C": "Liên hiệp công nhân là nội dung thứ ba của Cương lĩnh."
+  },
+  "meo": "Tự quyết = tự quyết định vận mệnh."
+ },
+ "253-29": {
+  "chuong": 6,
+  "muc": "2.2",
+  "ten_muc": "Tôn giáo ở Việt Nam và chính sách tôn giáo của Đảng, Nhà nước ta hiện nay",
+  "trang": "118",
+  "bai": "c6-b5",
+  "trich": "có tôn giáo nội sinh, như Cao Đài, Hòa Hảo",
+  "giai_thich": "Nội sinh là sinh ra ngay trong nước. Đạo Cao Đài ra đời ở Nam Bộ, các tôn giáo còn lại trong đề đều từ nước ngoài truyền vào.",
+  "sai": {
+   "A": "Du nhập từ bên ngoài.",
+   "B": "Du nhập từ bên ngoài.",
+   "D": "Có mặt ở Việt Nam rất lâu nên dễ nhầm, nhưng cũng du nhập từ bên ngoài."
+  },
+  "meo": "Nội sinh nhớ hai tên: Cao Đài, Hòa Hảo."
+ },
+ "253-33": {
+  "chuong": 6,
+  "muc": "1.2",
+  "ten_muc": "Dân tộc và quan hệ dân tộc ở Việt Nam",
+  "trang": "110",
+  "bai": "c6-b2",
+  "trich": "Các dân tộc thiểu số ở Việt Nam phân bố chủ yếu ở địa bàn có vị trí chiến lược quan trọng",
+  "giai_thich": "Đây là tên của một đặc điểm dân tộc ở Việt Nam trong giáo trình. 53 dân tộc thiểu số sống trên ¾ diện tích lãnh thổ, ở biên giới, hải đảo, vùng sâu, vùng xa.",
+  "sai": {
+   "A": "Chỉ là một vùng, chưa đủ.",
+   "C": "Có thật ngoài đời nên dễ chọn nhầm, nhưng còn thiếu Tây Nam Bộ, hải đảo và không phải câu của giáo trình.",
+   "D": "Chỉ kể hai vùng, chưa đủ."
+  },
+  "meo": "Hỏi nơi ở của dân tộc thiểu số, nhớ “vị trí chiến lược”."
+ },
+ "253-39": {
+  "chuong": 6,
+  "muc": "2.2",
+  "ten_muc": "Tôn giáo ở Việt Nam và chính sách tôn giáo của Đảng, Nhà nước ta hiện nay",
+  "trang": "119",
+  "bai": "c6-b5",
+  "trich": "chức năng của họ là truyền bá, thực hành giáo lý, giáo luật, lễ nghi, quản lý tổ chức của tôn giáo",
+  "giai_thich": "Chức sắc là người có chức vụ, phẩm sắc trong tôn giáo. Việc đầu tiên giáo trình kể là truyền bá và thực hành giáo lý, giáo luật.",
+  "sai": {
+   "A": "Có diễn ra trong thực tế, nhưng không được kể là chức năng của chức sắc.",
+   "B": "Giáo trình ghi là duy trì, củng cố, phát triển tôn giáo, không ghi mở rộng số tín đồ là việc chủ yếu.",
+   "D": "Là đặc điểm chung của các tôn giáo ở Việt Nam, không phải nhiệm vụ của chức sắc."
+  },
+  "meo": "Chức sắc: truyền đạo và giữ đạo."
  }
 }

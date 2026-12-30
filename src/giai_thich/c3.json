@@ -838,5 +838,96 @@
    "D": "Đại hội IX làm rõ con đường bỏ qua chế độ tư bản chủ nghĩa."
   },
   "meo": "Đặc trưng ra đời cùng Cương lĩnh 1991."
+ },
+ "253-01": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "có hai loại quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản: 1) Quá độ trực tiếp từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đối với những nước đã trải qua chủ nghĩa tư bản phát triển",
+  "giai_thich": "Loại còn lại là “Quá độ gián tiếp” (tr. 57), dành cho nước chưa trải qua chủ nghĩa tư bản phát triển. Hai loại chia theo điểm xuất phát của mỗi nước.",
+  "sai": {
+   "A": "Chủ quan và khách quan là cách chia các điều kiện, không phải hình thức quá độ.",
+   "B": "Từng bước hay nhảy vọt chỉ nói tốc độ biến đổi, giáo trình không chia như vậy.",
+   "D": "Cũng chỉ nói tốc độ biến đổi, không nói nước đó đi lên từ đâu."
+  },
+  "meo": "Đã qua tư bản phát triển thì trực tiếp, chưa qua thì gián tiếp.",
+  "ghi_chu": "Giáo trình ghi cách chia này là của các nhà sáng lập chủ nghĩa xã hội khoa học, không ghi riêng tên Lênin."
+ },
+ "253-06": {
+  "chuong": 3,
+  "muc": "2.1",
+  "ten_muc": "Tính tất yếu khách quan của thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "57",
+  "bai": "c3-b3",
+  "trich": "Cho đến nay thời kỳ quá độ trực tiếp lên chủ nghĩa cộng sản từ chủ nghĩa tư bản phát triển chưa từng diễn ra",
+  "giai_thich": "Chưa có nước tư bản phát triển nào đi thẳng lên chủ nghĩa cộng sản. Liên Xô, Đông Âu, Trung Quốc, Việt Nam đều đi theo con đường gián tiếp.",
+  "sai": {
+   "A": "Không phải tên một hình thức quá độ trong giáo trình.",
+   "B": "Không phải tên một hình thức quá độ trong giáo trình.",
+   "C": "Đây là hình thức đã diễn ra trên thực tế."
+  },
+  "meo": "Trực tiếp: chưa từng. Gián tiếp: đã và đang."
+ },
+ "253-07": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "55",
+  "bai": "c3-b2",
+  "trich": "văn hóa là nền tảng tinh thần của xã hội, mục tiêu, động lực của phát triển xã hội",
+  "giai_thich": "Ba chữ “nền tảng”, “mục tiêu”, “động lực” đều cho biết văn hóa đứng ở đâu và làm được gì cho xã hội. Đó là nói về vị trí, vai trò.",
+  "sai": {
+   "A": "Chỉ ứng với chữ “nền tảng”, bỏ sót mục tiêu và động lực.",
+   "B": "Câu này không so sánh văn hóa cao hay thấp, nhiều hay ít.",
+   "D": "Câu này không kể văn hóa gồm những gì."
+  },
+  "meo": "Nền tảng, mục tiêu, động lực = vị trí, vai trò."
+ },
+ "253-11": {
+  "chuong": 3,
+  "muc": "3.1",
+  "ten_muc": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
+  "trang": "60",
+  "bai": "c3-b4",
+  "trich": "tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ, để phát triển nhanh lực lượng sản xuất",
+  "giai_thich": "Ta bỏ qua sự thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản, nhưng vẫn học cái hay của họ. Khoa học và công nghệ được nêu riêng vì giúp lực lượng sản xuất phát triển nhanh.",
+  "sai": {
+   "B": "Không được văn kiện nêu riêng sau chữ “đặc biệt”.",
+   "C": "Dân chủ tư sản thuộc kiến trúc thượng tầng, không phải thứ được nhấn mạnh ở đây.",
+   "D": "Cơ sở vật chất là cái ta phải tự xây dựng nhờ khoa học và công nghệ."
+  },
+  "meo": "Bỏ sự thống trị của tư bản, giữ khoa học và công nghệ."
+ },
+ "253-17": {
+  "chuong": 3,
+  "muc": "1.3",
+  "ten_muc": "Những đặc trưng cơ bản của chủ nghĩa xã hội",
+  "trang": "52",
+  "bai": "c3-b2",
+  "trich": "chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ Đây là đặc trưng thể hiện thuộc tính bản chất của chủ nghĩa xã hội",
+  "giai_thich": "Giáo trình nêu sáu đặc trưng, nhưng chỉ đặc trưng này được ghi là “thuộc tính bản chất”. Đề hỏi đặc trưng bản chất nên chọn nó.",
+  "sai": {
+   "B": "Con người phát triển là mục tiêu hướng tới, không phải đặc trưng được gọi là bản chất.",
+   "C": "Là đặc trưng về kinh tế, và giáo trình chỉ nói công hữu tư liệu sản xuất chủ yếu, không phải mọi tư liệu sản xuất.",
+   "D": "Cũng là đặc trưng về phương diện kinh tế."
+  },
+  "meo": "Thuộc tính bản chất = nhân dân làm chủ."
+ },
+ "253-24": {
+  "chuong": 3,
+  "muc": "2.2",
+  "ten_muc": "Đặc điểm thời kỳ quá độ lên chủ nghĩa xã hội",
+  "trang": "58",
+  "bai": "c3-b3",
+  "trich": "Xã hội của thời kỳ quá độ là xã hội có sự đan xen của nhiều tàn dư về mọi phương diện kinh tế, đạo đức, tinh thần của chủ nghĩa tư bản và những yếu tố mới mang tính chất xã hội chủ nghĩa",
+  "giai_thich": "Tàn dư cũ là phần lạc hậu, yếu tố mới là phần tiến bộ. Hai thứ cùng tồn tại vì xã hội đang chuyển từ cũ sang mới.",
+  "sai": {
+   "A": "Không phải tên một thời kỳ trong giáo trình.",
+   "B": "Tiền sử là buổi đầu của loài người, không liên quan tới sự đan xen cũ và mới này.",
+   "C": "Quá chung, thời nào cũng là lịch sử."
+  },
+  "meo": "Đan xen cũ và mới là quá độ."
  }
 }

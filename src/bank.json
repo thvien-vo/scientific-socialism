@@ -5849,7 +5849,7 @@
  },
  {
   "id": "9h-23",
-  "src": "HK211 ca 9h",
+  "src": "HK211 ca 9h · HK253",
   "ch": 6,
   "type": "single",
   "ans": [
@@ -6704,7 +6704,7 @@
  },
  {
   "id": "tk-733",
-  "src": "Tham khảo HK211",
+  "src": "Tham khảo HK211 · HK253",
   "ch": 7,
   "type": "single",
   "ans": [
@@ -7651,5 +7651,765 @@
   "ex": "",
   "flag": "",
   "group": "203-19"
+ },
+ {
+  "id": "253-01",
+  "src": "HK253",
+  "ch": 3,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Lênin phân loại các hình thức quá độ lên chủ nghĩa xã hội gồm",
+  "opts": [
+   "chủ quan và khách quan.",
+   "từng bước và nhảy vọt.",
+   "trực tiếp và gián tiếp.",
+   "dần dần và nhảy vọt."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-01"
+ },
+ {
+  "id": "253-02",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   1
+  ],
+  "q": "Theo Chủ nghĩa Mác - Lênin, dân chủ là sản phẩm và là thành quả của quá trình",
+  "opts": [
+   "phát triển văn hóa.",
+   "đấu tranh giai cấp.",
+   "hình thành nhà nước.",
+   "phát triển xã hội."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-02"
+ },
+ {
+  "id": "253-03",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Nhà nước xã hội chủ nghĩa là một kiểu nhà nước mà sự thống trị chính trị thuộc về giai cấp nào?",
+  "opts": [
+   "Giai cấp cách mạng.",
+   "Giai cấp nông dân.",
+   "Giai cấp công nhân.",
+   "Giai cấp tiểu tư sản."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-03"
+ },
+ {
+  "id": "253-04",
+  "src": "HK253",
+  "ch": 5,
+  "type": "single",
+  "ans": [
+   1
+  ],
+  "q": "Xác định yếu tố nào đóng vai trò quyết định đối với sự biến đổi cơ cấu xã hội theo quan điểm của chủ nghĩa Mác - Lênin?",
+  "opts": [
+   "Lực lượng sản xuất.",
+   "Sản xuất kinh tế.",
+   "Cơ sở hạ tầng.",
+   "Người lao động."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-04"
+ },
+ {
+  "id": "253-05",
+  "src": "HK253",
+  "ch": 2,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Theo chủ nghĩa Mác - Lênin, để phát triển giai cấp công nhân về số lượng và chất lượng, cần thực hiện hai biện pháp cơ bản: thứ nhất là phát triển công nghiệp, thứ hai là",
+  "opts": [
+   "xây dựng Đảng Cộng sản.",
+   "thiết lập chuyên chính vô sản.",
+   "mở rộng liên minh giai cấp.",
+   "thành lập Nhà nước vô sản."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "253-05"
+ },
+ {
+  "id": "253-06",
+  "src": "HK253",
+  "ch": 3,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Theo quan điểm chủ nghĩa Mác - Lênin, trên thế giới chưa diễn ra hình thức quá độ nào từ chủ nghĩa tư bản lên chủ nghĩa cộng sản?",
+  "opts": [
+   "Quá độ khách quan.",
+   "Quá độ tiệm tiến.",
+   "Quá độ gián tiếp.",
+   "Quá độ trực tiếp."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-06"
+ },
+ {
+  "id": "253-07",
+  "src": "HK253",
+  "ch": 3,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Theo quan điểm chủ nghĩa Mác - Lênin: Văn hoá là nền tảng tinh thần của xã hội, mục tiêu, động lực của sự phát triển xã hội. Nhận định trên nhấn mạnh điều gì của văn hoá?",
+  "opts": [
+   "Cơ sở, tiền đề.",
+   "Tính chất, mức độ.",
+   "Vị trí, vai trò.",
+   "Nội dung, tính chất."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-07"
+ },
+ {
+  "id": "253-08",
+  "src": "HK253",
+  "ch": 2,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Trong khối liên minh giai cấp, để thực hiện sứ mệnh lịch sử lãnh đạo cách mạng, giai cấp công nhân phải thông qua tổ chức nào?",
+  "opts": [
+   "Đảng Cộng sản.",
+   "Đoàn Thanh niên.",
+   "Mặt trận Tổ quốc.",
+   "Công đoàn."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-08"
+ },
+ {
+  "id": "253-09",
+  "src": "HK253",
+  "ch": 2,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Để khắc phục tâm lý tiểu nông và lối sống nông dân, giai cấp công nhân cần rèn luyện yếu tố nào?",
+  "opts": [
+   "Phong cách làm việc hiện đại.",
+   "Nề nếp lao động tập thể.",
+   "Tác phong công nghiệp.",
+   "Kỷ luật trong sản xuất."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "253-09"
+ },
+ {
+  "id": "253-10",
+  "src": "HK253",
+  "ch": 5,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Nhận biết lực lượng nào được xem là lực lượng lao động sáng tạo đặc biệt trong quá trình đẩy mạnh công nghiệp hoá, hiện đại hoá và hội nhập quốc tế ở Việt Nam hiện nay?",
+  "opts": [
+   "Giai cấp công nhân.",
+   "Đội ngũ doanh nhân.",
+   "Lực lượng thanh niên.",
+   "Đội ngũ trí thức."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-10"
+ },
+ {
+  "id": "253-11",
+  "src": "HK253",
+  "ch": 3,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Trong Đại hội IX (2001) của Đảng chỉ rõ: Thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là bỏ qua chế độ tư bản chủ nghĩa nhưng phải tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt là về",
+  "opts": [
+   "khoa học và công nghệ.",
+   "nền giáo dục của tư bản.",
+   "nền dân chủ của tư sản.",
+   "cơ sở vật chất kỹ thuật."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-11"
+ },
+ {
+  "id": "253-12",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Nền dân chủ xã hội chủ nghĩa là nền dân chủ cao hơn về chất so với nền dân chủ nào trong lịch sử?",
+  "opts": [
+   "Nền dân chủ công xã.",
+   "Nền dân chủ vô sản.",
+   "Nền dân chủ tư sản.",
+   "Nền dân chủ phong kiến."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-12"
+ },
+ {
+  "id": "253-13",
+  "src": "HK253",
+  "ch": 7,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Khi nghiên cứu về gia đình, Ph.Ăngghen cho rằng: Hình thức gia đình một vợ một chồng bắt đầu xuất hiện trong xã hội",
+  "opts": [
+   "tư bản chủ nghĩa.",
+   "cộng sản nguyên thủy.",
+   "cộng sản chủ nghĩa.",
+   "chiếm hữu nô lệ."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "tk-733"
+ },
+ {
+  "id": "253-14",
+  "src": "HK253",
+  "ch": 5,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Nhà nước thực hiện xây dựng chính sách phát triển kinh tế, văn hoá, xã hội trong từng giai đoạn lịch sử dựa trên căn cứ cơ bản nào?",
+  "opts": [
+   "Cơ cấu xã hội - nghề nghiệp.",
+   "Cơ cấu xã hội - tôn giáo.",
+   "Cơ cấu xã hội - dân số.",
+   "Cơ cấu xã hội - giai cấp."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-14"
+ },
+ {
+  "id": "253-15",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "So với tôn giáo, nhận diện nội hàm cơ bản của khái niệm tín ngưỡng?",
+  "opts": [
+   "Hẹp hơn.",
+   "Đồng nhất.",
+   "Đối lập.",
+   "Rộng hơn."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "9h-23"
+ },
+ {
+  "id": "253-16",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Xác định mục tiêu chính trị của mỗi quốc gia trong thời đại ngày nay?",
+  "opts": [
+   "Có quyền tự quyết.",
+   "Liên hiệp các dân tộc.",
+   "Độc lập dân tộc.",
+   "Bình đẳng dân tộc."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "253-16"
+ },
+ {
+  "id": "253-17",
+  "src": "HK253",
+  "ch": 3,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Hãy nhận biết đâu là đặc trưng bản chất của chủ nghĩa xã hội theo quan điểm chủ nghĩa Mác - Lênin?",
+  "opts": [
+   "Xã hội do nhân dân lao động làm chủ.",
+   "Con người được tạo điều kiện phát triển.",
+   "Chế độ công hữu về các tư liệu sản xuất.",
+   "Xã hội có một nền kinh tế phát triển cao."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-17"
+ },
+ {
+  "id": "253-18",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Nêu rõ nội dung nào trong Cương lĩnh dân tộc của V.I.Lênin thể hiện việc đấu tranh chống chủ nghĩa phân biệt chủng tộc?",
+  "opts": [
+   "Các dân tộc hoàn toàn bình đẳng.",
+   "Các dân tộc hoàn toàn tự quyết.",
+   "Các dân tộc hoàn toàn độc lập.",
+   "Các dân tộc hoàn toàn dân chủ."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-18"
+ },
+ {
+  "id": "253-19",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Liệt kê theo trình tự các hình thức cộng đồng người phát triển từ thấp đến cao theo quan điểm của chủ nghĩa Mác - Lênin?",
+  "opts": [
+   "Bộ lạc, thị tộc, bộ tộc, dân tộc.",
+   "Bộ tộc, thị tộc, bộ lạc, dân tộc.",
+   "Thị tộc, bộ lạc, bộ tộc, dân tộc.",
+   "Thị tộc, bộ tộc, dân tộc, bộ lạc."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-19"
+ },
+ {
+  "id": "253-20",
+  "src": "HK253",
+  "ch": 2,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Điều kiện khách quan nào quy định sứ mệnh lịch sử của giai cấp công nhân?",
+  "opts": [
+   "Lực lượng sản xuất ra của cải vật chất chủ yếu.",
+   "Tính tổ chức, kỷ luật lao động và tinh thần hợp tác.",
+   "Địa vị kinh tế trong sản xuất đại công nghiệp.",
+   "Nền công nghiệp rèn luyện tinh thần cách mạng."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-20"
+ },
+ {
+  "id": "253-21",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Trong Cương lĩnh dân tộc của V.I.Lênin, nội dung các dân tộc được quyền tự quyết, quyền tự quyết dân tộc được hiểu là quyền",
+  "opts": [
+   "liên hiệp tất cả các dân tộc lại.",
+   "bình đẳng về mọi mặt ở quốc tế.",
+   "liên hiệp tất cả công nhân lại.",
+   "quyết định vận mệnh đất nước."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-21"
+ },
+ {
+  "id": "253-22",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam mang bản chất giai cấp công nhân, phục vụ cho lợi ích của",
+  "opts": [
+   "Nhân dân.",
+   "Nông dân.",
+   "công nhân.",
+   "công dân."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-22"
+ },
+ {
+  "id": "253-23",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Để đảm bảo quyền con người, các chính sách, pháp luật nhà nước phải dựa vào yếu tố nào?",
+  "opts": [
+   "Nhu cầu, mong muốn của cá nhân.",
+   "Quyền lực, vị thế của nhà nước.",
+   "Ý chí, nguyện vọng của nhân dân.",
+   "Truyền thống, tập quán của xã hội."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-23"
+ },
+ {
+  "id": "253-24",
+  "src": "HK253",
+  "ch": 3,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Theo V.I.Lênin, giai đoạn xã hội tồn tại sự đan xen giữa những yếu tố lạc hậu và tiến bộ là thời kỳ",
+  "opts": [
+   "phát triển.",
+   "tiền sử.",
+   "lịch sử.",
+   "quá độ."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-24"
+ },
+ {
+  "id": "253-25",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Mục tiêu hàng đầu của nhà nước xã hội chủ nghĩa là chăm lo cho lợi ích của đối tượng nào?",
+  "opts": [
+   "Tầng lớp quản lý đặc quyền.",
+   "Giai cấp thống trị bóc lột.",
+   "Đại đa số nhân dân lao động.",
+   "Thiểu số tầng lớp tư sản."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-25"
+ },
+ {
+  "id": "253-26",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   1
+  ],
+  "q": "Theo Chủ nghĩa Mác - Lênin, về phương diện quyền lực, dân chủ là quyền lực thuộc về ai?",
+  "opts": [
+   "Nhà nước chuyên chế.",
+   "Nhân dân.",
+   "Tầng lớp quý tộc.",
+   "Giai cấp thống trị."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-26"
+ },
+ {
+  "id": "253-27",
+  "src": "HK253",
+  "ch": 7,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Sự khác biệt lớn nhất của gia đình đối với các đơn vị kinh tế khác là sản xuất và tái sản xuất ra yếu tố nào?",
+  "opts": [
+   "Tư liệu lao động.",
+   "Lực lượng sản xuất.",
+   "Sức lao động cho xã hội.",
+   "Đối tượng lao động."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-27"
+ },
+ {
+  "id": "253-28",
+  "src": "HK253",
+  "ch": 7,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Trong gia đình, việc cha mẹ mẫu mực, con cháu hiếu thảo, thể hiện giá trị gì?",
+  "opts": [
+   "Giá trị pháp lý.",
+   "Giá trị kinh tế.",
+   "Giá trị văn hóa.",
+   "Giá trị chính trị."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "253-28"
+ },
+ {
+  "id": "253-29",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Trong các tôn giáo sau đây, tôn giáo nào là tôn giáo nội sinh được hình thành ở Việt Nam?",
+  "opts": [
+   "Công Giáo.",
+   "Tin Lành.",
+   "Cao Đài.",
+   "Phật Giáo."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-29"
+ },
+ {
+  "id": "253-30",
+  "src": "HK253",
+  "ch": 7,
+  "type": "single",
+  "ans": [
+   1
+  ],
+  "q": "Khi nhấn mạnh “Gia đình là tế bào của xã hội”, Chủ tịch Hồ Chí Minh muốn đề cập đến điều gì của gia đình đối với xã hội?",
+  "opts": [
+   "Mục đích.",
+   "Vai trò.",
+   "Tính chất.",
+   "Đặc điểm."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-30"
+ },
+ {
+  "id": "253-31",
+  "src": "HK253",
+  "ch": 7,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Ở Việt Nam hiện nay, Nhà nước xã hội chủ nghĩa thúc đẩy việc xây dựng gia đình bằng",
+  "opts": [
+   "chủ trương của Đảng cộng sản.",
+   "đường lối và chính sách xã hội.",
+   "luật pháp và chính sách xã hội.",
+   "luật pháp và những đường lối."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-31"
+ },
+ {
+  "id": "253-32",
+  "src": "HK253",
+  "ch": 2,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Phương hướng Đại hội XIII của Đảng Cộng sản Việt Nam (01/2021) tập trung xây dựng giai cấp công nhân hiện đại theo hướng nào?",
+  "opts": [
+   "Hiện đại, lớn mạnh.",
+   "Toàn diện, hài hòa.",
+   "Tiên tiến, vững vàng.",
+   "Năng động, sáng tạo."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "253-32"
+ },
+ {
+  "id": "253-33",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   1
+  ],
+  "q": "Các dân tộc thiểu số Việt Nam phân bố chủ yếu ở",
+  "opts": [
+   "các tỉnh miền núi ở phía Bắc Trung Bộ.",
+   "địa bàn có vị trí chiến lược quan trọng.",
+   "Tây Nguyên và các tỉnh miền núi phía Bắc.",
+   "duyên hải Nam trung bộ và Tây Nguyên."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-33"
+ },
+ {
+  "id": "253-34",
+  "src": "HK253",
+  "ch": 4,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Để thúc đẩy sự phát triển kinh tế - xã hội, nhà nước xã hội chủ nghĩa cần coi lợi ích nào là động lực cơ bản nhất?",
+  "opts": [
+   "Lợi ích chính trị của giai cấp công nhân.",
+   "Lợi ích văn hóa của toàn thể nhân dân.",
+   "Lợi ích kinh tế của người lao động.",
+   "Lợi ích xã hội của tập thể lao động."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-34"
+ },
+ {
+  "id": "253-35",
+  "src": "HK253",
+  "ch": 7,
+  "type": "single",
+  "ans": [
+   1
+  ],
+  "q": "Theo Ph.Ăngghen, gia đình không chỉ sản xuất ra tư liệu sinh hoạt mà còn sản xuất ra",
+  "opts": [
+   "các giá trị kinh tế.",
+   "bản thân con người.",
+   "các giá trị tinh thần.",
+   "mối quan hệ xã hội."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-35"
+ },
+ {
+  "id": "253-36",
+  "src": "HK253",
+  "ch": 2,
+  "type": "single",
+  "ans": [
+   0
+  ],
+  "q": "Để thực hiện được sứ mệnh lịch sử của mình, giai cấp công nhân Việt Nam phải thường xuyên giáo dục cho các thế hệ công nhân và lao động trẻ ở nước ta yếu tố nào?",
+  "opts": [
+   "Chủ nghĩa yêu nước.",
+   "Phẩm chất đạo đức.",
+   "Kỹ năng chuyên môn.",
+   "Tinh thần yêu nghề."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-36"
+ },
+ {
+  "id": "253-37",
+  "src": "HK253",
+  "ch": 5,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Xác định mục đích của việc nghiên cứu cơ cấu xã hội - nghề nghiệp theo quan điểm của chủ nghĩa Mác - Lênin?",
+  "opts": [
+   "Làm rõ tiêu chuẩn nghề nghiệp để con người đạt đến.",
+   "Làm rõ ngành nghề nào là quan trọng trong xã hội.",
+   "Làm rõ các ngành nghề được phân công trong xã hội.",
+   "Làm rõ thực trạng cơ cấu, tỷ trọng các ngành nghề."
+  ],
+  "ex": "",
+  "flag": "unsure",
+  "group": "253-37"
+ },
+ {
+  "id": "253-38",
+  "src": "HK253",
+  "ch": 7,
+  "type": "single",
+  "ans": [
+   3
+  ],
+  "q": "Theo V.I.Lênin, chính quyền nào đầu tiên và duy nhất trên thế giới đã hủy bỏ tất cả những đặc quyền của người đàn ông trong gia đình?",
+  "opts": [
+   "Nhà nước phong kiến.",
+   "Chính quyền tư sản.",
+   "Nhà nước tư sản.",
+   "Chính quyền Xô viết."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-38"
+ },
+ {
+  "id": "253-39",
+  "src": "HK253",
+  "ch": 6,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Theo quan điểm của chủ nghĩa Mác - Lênin, nhiệm vụ chủ yếu của hàng ngũ chức sắc trong các tổ chức tôn giáo là",
+  "opts": [
+   "thiết lập và duy trì quan hệ với các tổ chức tôn giáo khác.",
+   "phát triển và mở rộng lực lượng tín đồ của tôn giáo.",
+   "truyền bá và thực hành giáo lý, giáo luật của tôn giáo.",
+   "duy trì quan hệ với các tổ chức tôn giáo ở nước ngoài."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-39"
+ },
+ {
+  "id": "253-40",
+  "src": "HK253",
+  "ch": 2,
+  "type": "single",
+  "ans": [
+   2
+  ],
+  "q": "Đặc điểm nào sau đây đề cập đến địa vị kinh tế-xã hội của giai cấp công nhân?",
+  "opts": [
+   "Không kiểm soát hệ thống phân phối xã hội.",
+   "Không quản lý quá trình sản xuất xã hội.",
+   "Không sở hữu tư liệu sản xuất chủ yếu.",
+   "Không nắm giữ quyền lực kinh tế chủ yếu."
+  ],
+  "ex": "",
+  "flag": "",
+  "group": "253-40"
  }
 ]
